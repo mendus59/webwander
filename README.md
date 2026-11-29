@@ -1,7 +1,7 @@
 # 🧭 WebWander
 
 <!-- site-summary:start -->
-<!-- This section is this project's card on https://mendus59.github.io and is copied there daily.
+<!-- This section is this project's card on https://patmendus.com and is copied there daily.
      Keep it true of what's on main: one plain-text summary line (max 160 characters), then 1-6 short bullets.
      See CLAUDE.md ("Site summary"). -->
 Wander the fun, weird and creative corners of the web, one click at a time.
@@ -27,7 +27,7 @@ long explorable essay, an obscure net-art page, a retro homepage, a programming 
 a philosophy essay, a political manifesto, a contrarian rant and a French-language collection
 must all clear the proposal threshold, and an ad-heavy listicle must not.
 
-**Live site:** <https://mendus59.github.io/webwander/> · **Setup:** [SETUP.md](SETUP.md)
+**Live site:** <https://patmendus.com/webwander/> · **Setup:** [SETUP.md](SETUP.md)
 
 ## How it works
 
