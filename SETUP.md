@@ -16,7 +16,7 @@ Firebase's free Spark plan. Setup takes about 15 minutes, all in web consoles.
 ## 2. Turn on Google sign-in
 
 1. **Build > Authentication > Get started**, then pick **Google** under sign-in providers and enable it.
-2. **Authentication > Settings > Authorized domains > Add domain** and add `mendus59.github.io`.
+2. **Authentication > Settings > Authorized domains > Add domain** and add `patmendus.com`.
 
 ## 3. Create the database
 
@@ -45,7 +45,7 @@ Firebase's free Spark plan. Setup takes about 15 minutes, all in web consoles.
 
 **repo Settings > Pages > Build and deployment > Source: GitHub Actions.** The
 "Deploy site to GitHub Pages" workflow publishes `site/` to
-<https://mendus59.github.io/webwander/> on every push to `main`.
+<https://patmendus.com/webwander/> on every push to `main`.
 
 ## 6. Fill the database
 
