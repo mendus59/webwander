@@ -1,1276 +1,528 @@
 [
 {
-"url": "https://fernwayer.com/japan/tokyo/things-to-do-tokyo",
-"parentScore": 89,
-"from": "https://tour-hiro.com/",
-"parentCats": [
-"toys",
-"world"
-]
-},
-{
-"url": "https://datatuneconf.com/workshops/arguing-with-robots.html",
-"parentScore": 87,
-"from": "https://erikdarling.com/",
-"parentCats": [
-"programming",
-"toys",
-"photo"
-]
-},
-{
-"url": "https://eventbrite.com/e/ai-workshop-by-erik-darling-nobody-wants-to-tune-queries-by-hand-anymore-tickets-2004654066276",
-"parentScore": 87,
-"from": "https://erikdarling.com/",
-"parentCats": [
-"programming",
-"toys",
-"photo"
-]
-},
-{
-"url": "https://seaql.nl/en/programme",
-"parentScore": 87,
-"from": "https://erikdarling.com/",
-"parentCats": [
-"programming",
-"toys",
-"photo"
-]
-},
-{
-"url": "https://sqlbits.com/Speakers/Erik_Darling",
-"parentScore": 87,
-"from": "https://erikdarling.com/",
-"parentCats": [
-"programming",
-"toys",
-"photo"
-]
-},
-{
-"url": "https://distill.pub/selforg/2021/textures",
-"parentScore": 86,
-"from": "https://cells2pixels.github.io/",
+"url": "http://doi.wiley.com/10.1207/s15516709cog2102_4",
+"parentScore": 94,
+"from": "https://distill.pub/selforg/2021/textures",
 "parentCats": [
 "simulation",
+"toys",
 "photo"
 ]
 },
 {
-"url": "https://people.epfl.ch/sabine.susstrunk?lang=en",
-"parentScore": 86,
-"from": "https://cells2pixels.github.io/",
+"url": "https://artnome.com/news/2018/12/30/deepdream-creator-unveils-very-first-images-after-three-years",
+"parentScore": 84,
+"from": "https://znah.net/",
 "parentCats": [
 "simulation",
-"photo"
+"dataviz",
+"toys"
 ]
 },
 {
-"url": "https://xyt0098.github.io/",
-"parentScore": 86,
-"from": "https://cells2pixels.github.io/",
+"url": "https://google-research.github.io/self-organising-systems/2022/diff-fsm",
+"parentScore": 84,
+"from": "https://znah.net/",
 "parentCats": [
 "simulation",
-"photo"
+"dataviz",
+"toys"
 ]
 },
 {
-"url": "https://znah.net/",
-"parentScore": 86,
-"from": "https://cells2pixels.github.io/",
+"url": "https://google-research.github.io/self-organising-systems/2022/jax-raycast",
+"parentScore": 84,
+"from": "https://znah.net/",
 "parentCats": [
 "simulation",
-"photo"
-]
-},
-{
-"url": "https://ca.engagingnetworks.app/page/email/message/view?templateId=854548",
-"parentScore": 84,
-"from": "https://accessnow.org/",
-"parentCats": [
-"politics"
-]
-},
-{
-"url": "https://cornershopcreative.com/",
-"parentScore": 84,
-"from": "https://accessnow.org/",
-"parentCats": [
-"politics"
-]
-},
-{
-"url": "https://protectnotsurveil.eu/",
-"parentScore": 84,
-"from": "https://accessnow.org/",
-"parentCats": [
-"politics"
-]
-},
-{
-"url": "https://rightscon.org/",
-"parentScore": 84,
-"from": "https://accessnow.org/",
-"parentCats": [
-"politics"
-]
-},
-{
-"url": "https://app.sheepcrm.com/fanseurope/login",
-"parentScore": 84,
-"from": "https://fanseurope.org/",
-"parentCats": [
+"dataviz",
 "toys"
 ]
 },
 {
-"url": "https://flickr.com/photos/186009626@N03",
+"url": "https://google-research.github.io/self-organising-systems/particle-lenia",
 "parentScore": 84,
-"from": "https://fanseurope.org/",
+"from": "https://znah.net/",
 "parentCats": [
+"simulation",
+"dataviz",
 "toys"
 ]
 },
 {
-"url": "https://more-features.com/",
+"url": "https://katevassgalerie.com/blog/the-art-and-science-of-alexander-mordvintsev",
 "parentScore": 84,
-"from": "https://fanseurope.org/",
+"from": "https://znah.net/",
 "parentCats": [
+"simulation",
+"dataviz",
 "toys"
 ]
 },
 {
-"url": "https://paypal.com/donate?cmd=_s-xclick&hosted_button_id=TS6BE6RX8Z7WQ&ssrt=1704797236910",
+"url": "https://lerandom.art/editorial/karl-sims-alexander-mordvintsev-on-merging-technology-and-biology",
 "parentScore": 84,
-"from": "https://fanseurope.org/",
+"from": "https://znah.net/",
 "parentCats": [
+"simulation",
+"dataviz",
 "toys"
 ]
 },
 {
-"url": "https://surveymonkey.co.uk/r/KKVJ8TB",
+"url": "https://observablehq.com/@znah/particle-lenia-from-scratch",
 "parentScore": 84,
-"from": "https://fanseurope.org/",
+"from": "https://znah.net/",
 "parentCats": [
+"simulation",
+"dataviz",
 "toys"
 ]
 },
 {
-"url": "http://psi.toronto.edu/?q=affinity+propagation",
+"url": "https://paradigms-of-intelligence.github.io/morpho",
 "parentScore": 84,
-"from": "https://oracleofnj.github.io/gitmap",
+"from": "https://znah.net/",
 "parentCats": [
-"maps",
-"toys",
-"programming"
-]
-},
-{
-"url": "http://aam-us-jobs.careerwebsite.com/c/search_results.cfm?site_id=8712",
-"parentScore": 82,
-"from": "https://aam-us.org/",
-"parentCats": [
-"history",
-"art",
+"simulation",
+"dataviz",
 "toys"
 ]
 },
 {
-"url": "http://museummarketplace.com/",
-"parentScore": 82,
-"from": "https://aam-us.org/",
+"url": "https://quantamagazine.org/self-assembly-gets-automated-in-reverse-of-game-of-life-20250910",
+"parentScore": 84,
+"from": "https://znah.net/",
 "parentCats": [
-"history",
-"art",
+"simulation",
+"dataviz",
 "toys"
 ]
 },
 {
-"url": "https://aam-us-jobs.careerwebsite.com/",
-"parentScore": 82,
-"from": "https://aam-us.org/",
+"url": "https://research.google/blog/inceptionism-going-deeper-into-neural-networks",
+"parentScore": 84,
+"from": "https://znah.net/",
 "parentCats": [
-"history",
-"art",
+"simulation",
+"dataviz",
 "toys"
 ]
 },
 {
-"url": "http://andreahedes.blogspot.ro/",
+"url": "https://swiss.gl/",
+"parentScore": 84,
+"from": "https://znah.net/",
+"parentCats": [
+"simulation",
+"dataviz",
+"toys"
+]
+},
+{
+"url": "https://bestservedhot.com/about",
+"parentScore": 83,
+"from": "https://cre8d-design.com/",
+"parentCats": [
+"food",
+"toys"
+]
+},
+{
+"url": "https://calendly.com/cre8d/strategy",
+"parentScore": 83,
+"from": "https://cre8d-design.com/",
+"parentCats": [
+"food",
+"toys"
+]
+},
+{
+"url": "https://cookingwithzahra.com/",
+"parentScore": 83,
+"from": "https://cre8d-design.com/",
+"parentCats": [
+"food",
+"toys"
+]
+},
+{
+"url": "https://elevation-northcote.co.nz/",
+"parentScore": 83,
+"from": "https://cre8d-design.com/",
+"parentCats": [
+"food",
+"toys"
+]
+},
+{
+"url": "https://justonecookbook.com/",
+"parentScore": 83,
+"from": "https://cre8d-design.com/",
+"parentCats": [
+"food",
+"toys"
+]
+},
+{
+"url": "https://playco.co.nz/",
+"parentScore": 83,
+"from": "https://cre8d-design.com/",
+"parentCats": [
+"food",
+"toys"
+]
+},
+{
+"url": "https://rachlmansfield.com/",
+"parentScore": 83,
+"from": "https://cre8d-design.com/",
+"parentCats": [
+"food",
+"toys"
+]
+},
+{
+"url": "https://terrawealth.com/",
+"parentScore": 83,
+"from": "https://cre8d-design.com/",
+"parentCats": [
+"food",
+"toys"
+]
+},
+{
+"url": "https://alastore.ala.org/PLhealthQs",
 "parentScore": 81,
-"from": "https://tilici.blog/",
-"parentCats": [
-"toys",
-"dataviz"
-]
-},
-{
-"url": "http://antonesei.timpul.ro/",
-"parentScore": 81,
-"from": "https://tilici.blog/",
-"parentCats": [
-"toys",
-"dataviz"
-]
-},
-{
-"url": "http://dan.romascanu.net/",
-"parentScore": 81,
-"from": "https://tilici.blog/",
-"parentCats": [
-"toys",
-"dataviz"
-]
-},
-{
-"url": "http://dorintudoran.com/feed",
-"parentScore": 81,
-"from": "https://tilici.blog/",
-"parentCats": [
-"toys",
-"dataviz"
-]
-},
-{
-"url": "http://horiagarbea.blogspot.ro/",
-"parentScore": 81,
-"from": "https://tilici.blog/",
-"parentCats": [
-"toys",
-"dataviz"
-]
-},
-{
-"url": "http://lorenastuparu.blogspot.com/",
-"parentScore": 81,
-"from": "https://tilici.blog/",
-"parentCats": [
-"toys",
-"dataviz"
-]
-},
-{
-"url": "http://updateslive.blogspot.ro/",
-"parentScore": 81,
-"from": "https://tilici.blog/",
-"parentCats": [
-"toys",
-"dataviz"
-]
-},
-{
-"url": "https://colibriwp.com/",
-"parentScore": 81,
-"from": "https://tilici.blog/",
-"parentCats": [
-"toys",
-"dataviz"
-]
-},
-{
-"url": "http://cota.com/",
-"parentScore": 81,
-"from": "https://ccad.edu/map",
-"parentCats": [
-"maps",
-"art"
-]
-},
-{
-"url": "http://shopccad.org/",
-"parentScore": 81,
-"from": "https://ccad.edu/map",
-"parentCats": [
-"maps",
-"art"
-]
-},
-{
-"url": "https://auth.onboardmeetings.com/login",
-"parentScore": 81,
-"from": "https://ccad.edu/map",
-"parentCats": [
-"maps",
-"art"
-]
-},
-{
-"url": "https://ccad.applicantpro.com/jobs",
-"parentScore": 81,
-"from": "https://ccad.edu/map",
-"parentCats": [
-"maps",
-"art"
-]
-},
-{
-"url": "https://ccad.ecampus.com/",
-"parentScore": 81,
-"from": "https://ccad.edu/map",
-"parentCats": [
-"maps",
-"art"
-]
-},
-{
-"url": "https://ccad.libguides.com/website",
-"parentScore": 81,
-"from": "https://ccad.edu/map",
-"parentCats": [
-"maps",
-"art"
-]
-},
-{
-"url": "https://ccad.ops-com.com/",
-"parentScore": 81,
-"from": "https://ccad.edu/map",
-"parentCats": [
-"maps",
-"art"
-]
-},
-{
-"url": "https://cota.com/riding-cota/how-to-ride",
-"parentScore": 81,
-"from": "https://ccad.edu/map",
-"parentCats": [
-"maps",
-"art"
-]
-},
-{
-"url": "http://broadreachpublishing.com/",
-"parentScore": 80,
-"from": "https://hughhowey.com/",
-"parentCats": [
-"stories"
-]
-},
-{
-"url": "https://hughhowey.tumblr.com/",
-"parentScore": 80,
-"from": "https://hughhowey.com/",
-"parentCats": [
-"stories"
-]
-},
-{
-"url": "https://wordpress.com/website-builder?partner_domain=hughhowey.com",
-"parentScore": 80,
-"from": "https://hughhowey.com/",
-"parentCats": [
-"stories"
-]
-},
-{
-"url": "https://alansepinwall.com/",
-"parentScore": 80,
-"from": "https://whatsalanwatching.com/",
+"from": "https://librarianbyday.net/",
 "parentCats": [
 "games"
 ]
 },
 {
-"url": "https://alansepinwall.com/books",
-"parentScore": 80,
-"from": "https://whatsalanwatching.com/",
+"url": "https://alastore.ala.org/wblw",
+"parentScore": 81,
+"from": "https://librarianbyday.net/",
 "parentCats": [
 "games"
 ]
 },
 {
-"url": "https://hachettebookgroup.com/titles/alan-sepinwall/serling/9781538773888",
-"parentScore": 80,
-"from": "https://whatsalanwatching.com/",
+"url": "https://alastore.ala.org/wellness",
+"parentScore": 81,
+"from": "https://librarianbyday.net/",
 "parentCats": [
 "games"
 ]
 },
 {
-"url": "https://shows.acast.com/tv-is-good",
+"url": "https://paypal.com/donate?cmd=_s-xclick&hosted_button_id=ZG2T3D4BYCSR8&ssrt=1743896719908",
+"parentScore": 81,
+"from": "https://llrx.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://amzn.to/3EyhrVq",
 "parentScore": 80,
-"from": "https://whatsalanwatching.com/",
+"from": "https://dan.langille.org/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://amzn.to/48CX7fs",
+"parentScore": 80,
+"from": "https://dan.langille.org/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://bsdcan.org/",
+"parentScore": 80,
+"from": "https://dan.langille.org/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://dvl-software.com/",
+"parentScore": 80,
+"from": "https://dan.langille.org/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://freebsddiary.org/",
+"parentScore": 80,
+"from": "https://dan.langille.org/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://freshports.org/",
+"parentScore": 80,
+"from": "https://dan.langille.org/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://freshsource.org/",
+"parentScore": 80,
+"from": "https://dan.langille.org/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://pgcon.org/",
+"parentScore": 80,
+"from": "https://dan.langille.org/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://racingsystem.com/",
+"parentScore": 80,
+"from": "https://dan.langille.org/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://unixathome.org/",
+"parentScore": 80,
+"from": "https://dan.langille.org/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "http://brainwrap.com/",
+"parentScore": 79,
+"from": "https://acasignups.net/",
 "parentCats": [
 "games"
 ]
 },
 {
-"url": "https://careers.mlh.io/",
-"parentScore": 80,
-"from": "https://mlh.com/",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://dev.to/mlh",
-"parentScore": 80,
-"from": "https://mlh.com/",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://dev.to/mlh/the-future-of-software-has-a-lot-more-builders-theyre-going-to-need-a-home-1k65",
-"parentScore": 80,
-"from": "https://mlh.com/",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://discord.mlh.io/",
-"parentScore": 80,
-"from": "https://mlh.com/",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://mlh.link/fellowship-faq",
-"parentScore": 80,
-"from": "https://mlh.com/",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://techtogether.io/",
-"parentScore": 80,
-"from": "https://mlh.com/",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://code.claude.com/docs/en/goal",
-"parentScore": 80,
-"from": "https://improveandrepeat.com/",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://code.claude.com/docs/en/tools-reference",
-"parentScore": 80,
-"from": "https://improveandrepeat.com/",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://godaddy.com/help/why-is-godaddy-removing-clientauth-eku-and-transitioning-to-the-r1-root-hierarchy-for-dv-tls-issuance-42783",
-"parentScore": 80,
-"from": "https://improveandrepeat.com/",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://pandoc.org/",
-"parentScore": 80,
-"from": "https://improveandrepeat.com/",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://podman.io/",
-"parentScore": 80,
-"from": "https://improveandrepeat.com/",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "http://cre8d-design.com/",
-"parentScore": 80,
-"from": "https://foodpolitics.com/",
-"parentCats": [
-"politics",
-"food",
-"toys"
-]
-},
-{
-"url": "https://anrdoezrs.net/links/7992675/type/dlg/sid/macmillan/https://www.barnesandnoble.com/s/9780374608699",
-"parentScore": 80,
-"from": "https://foodpolitics.com/",
-"parentCats": [
-"politics",
-"food",
-"toys"
-]
-},
-{
-"url": "https://booksamillion.com/product/9780374608699",
-"parentScore": 80,
-"from": "https://foodpolitics.com/",
-"parentCats": [
-"politics",
-"food",
-"toys"
-]
-},
-{
-"url": "https://bookshop.org/a/3214/9780374608699",
-"parentScore": 80,
-"from": "https://foodpolitics.com/",
-"parentCats": [
-"politics",
-"food",
-"toys"
-]
-},
-{
-"url": "https://chefannfoundation.org/blog/why-flavored-milk-should-be-removed-from-school-menus",
-"parentScore": 80,
-"from": "https://foodpolitics.com/",
-"parentCats": [
-"politics",
-"food",
-"toys"
-]
-},
-{
-"url": "https://congress.gov/bill/119th-congress/senate-bill/222",
-"parentScore": 80,
-"from": "https://foodpolitics.com/",
-"parentCats": [
-"politics",
-"food",
-"toys"
-]
-},
-{
-"url": "http://kevina.org/",
-"parentScore": 80,
-"from": "https://truncate.town/",
-"parentCats": [
-"games",
-"music"
-]
-},
-{
-"url": "http://scripts.sil.org/OFL",
-"parentScore": 80,
-"from": "https://truncate.town/",
-"parentCats": [
-"games",
-"music"
-]
-},
-{
-"url": "https://creativecommons.org/licenses/by-sa/3.0",
-"parentScore": 80,
-"from": "https://truncate.town/",
-"parentCats": [
-"games",
-"music"
-]
-},
-{
-"url": "https://en.wiktionary.org/wiki/Wiktionary:Main_Page",
-"parentScore": 80,
-"from": "https://truncate.town/",
-"parentCats": [
-"games",
-"music"
-]
-},
-{
-"url": "https://freesound.org/people/el_boss",
-"parentScore": 80,
-"from": "https://truncate.town/",
-"parentCats": [
-"games",
-"music"
-]
-},
-{
-"url": "https://freesound.org/people/el_boss/sounds/560698",
-"parentScore": 80,
-"from": "https://truncate.town/",
-"parentCats": [
-"games",
-"music"
-]
-},
-{
-"url": "https://share.google/8rKux6niCZ8S5SKtV",
+"url": "http://hixcompare.org/",
 "parentScore": 79,
-"from": "https://glencowans.com/",
+"from": "https://acasignups.net/",
 "parentCats": [
-"photo",
-"art",
-"nature"
+"games"
 ]
 },
 {
-"url": "https://tripadvisor.com.au/Attraction_Review-g285726-d2432318-Reviews-Glen_Cowans_Studio_at_the_Roundhouse-Fremantle_Greater_Perth_Western_Australia.html",
+"url": "http://kynect.ky.gov/",
 "parentScore": 79,
-"from": "https://glencowans.com/",
+"from": "https://acasignups.net/",
 "parentCats": [
-"photo",
-"art",
-"nature"
+"games"
 ]
 },
 {
-"url": "https://colonialwilliamsburg.org/",
+"url": "http://wahealthplanfinder.org/",
 "parentScore": 79,
-"from": "https://history.org/",
+"from": "https://acasignups.net/",
 "parentCats": [
-"history",
-"photo",
-"politics"
+"games"
 ]
 },
 {
-"url": "https://adamapples.blogspot.com/2026/12/pecks-pleasant-apple-review-taste.html",
+"url": "http://yourhealthidaho.org/",
 "parentScore": 79,
-"from": "https://terribleminds.com/",
+"from": "https://acasignups.net/",
 "parentCats": [
-"games",
-"toys"
+"games"
 ]
 },
 {
-"url": "https://buttondown.com/edyong209/archive/the-eds-up-ugh-fine-let-s-talk-about-ai",
+"url": "https://charlesgaba.substack.com/subscribe",
 "parentScore": 79,
-"from": "https://terribleminds.com/",
+"from": "https://acasignups.net/",
 "parentCats": [
-"games",
-"toys"
+"games"
 ]
 },
 {
-"url": "https://buttondown.com/maiht3k/archive/pangram-is-not-an-oracle",
+"url": "https://georgiaaccess.gov/",
 "parentScore": 79,
-"from": "https://terribleminds.com/",
+"from": "https://acasignups.net/",
 "parentCats": [
-"games",
-"toys"
+"games"
 ]
 },
 {
-"url": "https://doylestownbookshop.com/WendigHoliday",
+"url": "https://georgiaaccess.gov/press_release/georgia-access-portal-fully-operational-following-security-enhancements",
 "parentScore": 79,
-"from": "https://terribleminds.com/",
+"from": "https://acasignups.net/",
 "parentCats": [
-"games",
-"toys"
+"games"
 ]
 },
 {
-"url": "https://doylestownbookshop.com/book/9780593158791",
+"url": "https://hbex.coveredca.com/data-research/dashboards/open-enrollment-and-renewal-dashboard",
 "parentScore": 79,
-"from": "https://terribleminds.com/",
+"from": "https://acasignups.net/",
 "parentCats": [
-"games",
-"toys"
+"games"
 ]
 },
 {
-"url": "https://doylestownbookshop.com/search?q=Wendig%2C+Chuck&type=author",
+"url": "https://healthsherpa.com/agents/features",
 "parentScore": 79,
-"from": "https://terribleminds.com/",
+"from": "https://acasignups.net/",
 "parentCats": [
-"games",
-"toys"
+"games"
 ]
 },
 {
-"url": "https://dropout.tv/",
+"url": "https://hixcompare.org/",
 "parentScore": 79,
-"from": "https://terribleminds.com/",
+"from": "https://acasignups.net/",
 "parentCats": [
-"games",
-"toys"
+"games"
 ]
 },
 {
-"url": "https://menshealth.com/entertainment/g70077628/best-sci-fi-fantasy-books-2026",
+"url": "http://astro.theoj.org/",
 "parentScore": 79,
-"from": "https://terribleminds.com/",
+"from": "https://telescoper.blog/",
 "parentCats": [
-"games",
-"toys"
+"science"
 ]
 },
 {
-"url": "https://pangram.com/blog/pangram-4-technical",
+"url": "https://astro.theoj.org/",
 "parentScore": 79,
-"from": "https://terribleminds.com/",
+"from": "https://telescoper.blog/",
 "parentCats": [
-"games",
-"toys"
+"science"
 ]
 },
 {
-"url": "https://playfulbrains.substack.com/p/an-ai-detector-called-hemingway-ai",
+"url": "https://astro.theoj.org/article/175700-jwst-s-glimpse-an-overview-of-the-deepest-probe-of-early-galaxy-formation-and-cosmic-reionization",
 "parentScore": 79,
-"from": "https://terribleminds.com/",
+"from": "https://telescoper.blog/",
 "parentCats": [
-"games",
-"toys"
+"science"
 ]
 },
 {
-"url": "https://threads.com/share/H7GQeASyF",
+"url": "https://astro.theoj.org/article/175822-payne4gain-nlte-corrections-for-red-giants-in-milky-way-mapper-using-h-band-neural-network-emulators",
 "parentScore": 79,
-"from": "https://terribleminds.com/",
+"from": "https://telescoper.blog/",
 "parentCats": [
-"games",
-"toys"
+"science"
 ]
 },
 {
-"url": "https://3sarts.org/",
+"url": "https://astro.theoj.org/article/176796-synchrotron-filaments-in-radio-galaxies-rarity-stability-and-environmental-influences-from-lofar-and-rosat-observations",
 "parentScore": 79,
-"from": "https://dspshows.com/",
+"from": "https://telescoper.blog/",
 "parentCats": [
-"toys"
+"science"
 ]
 },
 {
-"url": "https://dsp-shows.hive-pages.com/dsp-shows-email-signup",
+"url": "https://ahajournals.org/doi/10.1161/CIR.0000000000000439",
 "parentScore": 79,
-"from": "https://dspshows.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://greenriverfestival.com/",
-"parentScore": 79,
-"from": "https://dspshows.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://nivassoc.org/",
-"parentScore": 79,
-"from": "https://dspshows.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://sungraphic.com/",
-"parentScore": 79,
-"from": "https://dspshows.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://tixr.com/groups/asburyhall/events/american-football-with-she-s-green-192447",
-"parentScore": 79,
-"from": "https://dspshows.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://tixr.com/groups/bombyx/events/rickie-lee-jones-202573",
-"parentScore": 79,
-"from": "https://dspshows.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://tixr.com/groups/dspshows/events/ani-difranco-214146",
-"parentScore": 79,
-"from": "https://dspshows.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://tixr.com/groups/dspshows/events/driftwood-202730",
-"parentScore": 79,
-"from": "https://dspshows.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://tixr.com/groups/dspshows/events/gillian-welch-david-rawlings-play-grateful-dead-acoustic-reckoning-207071",
-"parentScore": 79,
-"from": "https://dspshows.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://tixr.com/groups/dspshows/events/haley-heynderickx-w-john-roseboro-207135",
-"parentScore": 79,
-"from": "https://dspshows.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://tixr.com/groups/dspshows/events/juliana-hatfield-215973",
-"parentScore": 79,
-"from": "https://dspshows.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://tixr.com/groups/dspshows/events/low-lily-solstice-show-195078",
-"parentScore": 79,
-"from": "https://dspshows.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://fremantleports.com.au/community-education/port-walks",
-"parentScore": 78,
-"from": "https://freoview.wordpress.com/",
-"parentCats": [
-"art"
-]
-},
-{
-"url": "https://japingkaaboriginalart.com/collections/spinifex-artists-2026",
-"parentScore": 78,
-"from": "https://freoview.wordpress.com/",
-"parentCats": [
-"art"
-]
-},
-{
-"url": "https://tally.so/r/wk5e76",
-"parentScore": 78,
-"from": "https://freoview.wordpress.com/",
-"parentCats": [
-"art"
-]
-},
-{
-"url": "https://wa.gov.au/organisation/government-of-western-australia/western-australias-2029-bicentenary",
-"parentScore": 78,
-"from": "https://freoview.wordpress.com/",
-"parentCats": [
-"art"
-]
-},
-{
-"url": "https://wordpress.com/abuse?report_url=https%3A%2F%2Ffreoview.wordpress.com",
-"parentScore": 78,
-"from": "https://freoview.wordpress.com/",
-"parentCats": [
-"art"
-]
-},
-{
-"url": "https://wordpress.com/log-in?redirect_to=https%3A%2F%2Ffreoview.wordpress.com%2F2026%2F11%2F24%2Ffire-guts-fremantle-wood-resin-shop%2F&signup_flow=account",
-"parentScore": 78,
-"from": "https://freoview.wordpress.com/",
-"parentCats": [
-"art"
-]
-},
-{
-"url": "https://wordpress.com/reader/feeds/66994",
-"parentScore": 78,
-"from": "https://freoview.wordpress.com/",
-"parentCats": [
-"art"
-]
-},
-{
-"url": "http://abajournal.com/magazine/article/10th_annual_blawg_100",
-"parentScore": 78,
-"from": "https://bespacific.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "http://llrx.com/",
-"parentScore": 78,
-"from": "https://bespacific.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://llrx.com/",
-"parentScore": 78,
-"from": "https://bespacific.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://newsie.social/@bespacific",
-"parentScore": 78,
-"from": "https://bespacific.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://paypal.com/cgi-bin/webscr?bn=PP-DonationsBF%3Abtn_donateCC_LG.gif%3ANonHosted&business=2EJ9MPY6EBXXW&cmd=_donations&currency_code=USD&item_name=beSpacific&lc=US",
-"parentScore": 78,
-"from": "https://bespacific.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "http://b2fxxx.blogspot.com/",
-"parentScore": 78,
-"from": "https://memex.naughtons.org/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "http://blog.edtechie.net/",
-"parentScore": 78,
-"from": "https://memex.naughtons.org/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "http://enlightenmenteconomics.com/blog",
-"parentScore": 78,
-"from": "https://memex.naughtons.org/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "http://flickr.com/photos/naughton",
-"parentScore": 78,
-"from": "https://memex.naughtons.org/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "http://flickr.com/photos/naughton321",
-"parentScore": 78,
-"from": "https://memex.naughtons.org/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://adamtooze.substack.com/p/the-wealth-of-anthropic-stats-pocalypse",
-"parentScore": 78,
-"from": "https://memex.naughtons.org/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://ben-evans.com/benedictevans",
-"parentScore": 78,
-"from": "https://memex.naughtons.org/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://casssunstein.substack.com/p/on-richard-posner",
-"parentScore": 78,
-"from": "https://memex.naughtons.org/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://daringfireball.net/",
-"parentScore": 78,
-"from": "https://memex.naughtons.org/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://explorewealden.co.uk/",
-"parentScore": 78,
-"from": "https://hailshampavilion.co.uk/",
-"parentCats": [
-"games",
-"photo"
-]
-},
-{
-"url": "https://tickettailor.com/?rf=wdg_137504",
-"parentScore": 78,
-"from": "https://hailshampavilion.co.uk/",
-"parentCats": [
-"games",
-"photo"
-]
-},
-{
-"url": "https://tickettailor.com/all-tickets/hailshampavilion?show_date_filter=true&show_search_filter=true&show_sort=true",
-"parentScore": 78,
-"from": "https://hailshampavilion.co.uk/",
-"parentCats": [
-"games",
-"photo"
-]
-},
-{
-"url": "https://tripadvisor.co.uk/Attraction_Review-g499608-d3947934-Reviews-Hailsham_Pavilion-Hailsham_East_Sussex_England.html",
-"parentScore": 78,
-"from": "https://hailshampavilion.co.uk/",
-"parentCats": [
-"games",
-"photo"
-]
-},
-{
-"url": "http://goodreads.com/nosegraze",
-"parentScore": 78,
-"from": "https://shop.nosegraze.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://dial.acl.gov/home",
-"parentScore": 78,
-"from": "https://cdc.gov/covid/testing",
-"parentCats": [
-"learning"
-]
-},
-{
-"url": "https://fda.gov/medical-devices/coronavirus-covid-19-and-medical-devices/home-otc-covid-19-diagnostic-tests",
-"parentScore": 78,
-"from": "https://cdc.gov/covid/testing",
-"parentCats": [
-"learning"
-]
-},
-{
-"url": "https://fda.gov/medical-devices/coronavirus-covid-19-and-medical-devices/understanding-home-otc-covid-19-antigen-diagnostic-test-results",
-"parentScore": 78,
-"from": "https://cdc.gov/covid/testing",
-"parentCats": [
-"learning"
-]
-},
-{
-"url": "https://findahealthcenter.hrsa.gov/",
-"parentScore": 78,
-"from": "https://cdc.gov/covid/testing",
-"parentCats": [
-"learning"
-]
-},
-{
-"url": "https://hhs.gov/",
-"parentScore": 78,
-"from": "https://cdc.gov/covid/testing",
-"parentCats": [
-"learning"
-]
-},
-{
-"url": "https://hhs.gov/vulnerability-disclosure-policy",
-"parentScore": 78,
-"from": "https://cdc.gov/covid/testing",
-"parentCats": [
-"learning"
-]
-},
-{
-"url": "https://oig.hhs.gov/",
-"parentScore": 78,
-"from": "https://cdc.gov/covid/testing",
-"parentCats": [
-"learning"
-]
-},
-{
-"url": "https://snapchat.com/add/cdcgov",
-"parentScore": 78,
-"from": "https://cdc.gov/covid/testing",
-"parentCats": [
-"learning"
-]
-},
-{
-"url": "https://mas.to/@skiptools",
-"parentScore": 78,
-"from": "https://skip.dev/",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://billhunt.dev/",
-"parentScore": 78,
-"from": "https://greg.harmsboone.org/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://davidakennedy.com/",
-"parentScore": 78,
-"from": "https://greg.harmsboone.org/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://mcsweeneys.net/",
-"parentScore": 78,
-"from": "https://greg.harmsboone.org/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://ryansholin.com/",
-"parentScore": 78,
-"from": "https://greg.harmsboone.org/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://todayintabs.com/",
-"parentScore": 78,
-"from": "https://greg.harmsboone.org/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API",
-"parentScore": 78,
-"from": "https://react-aria.adobe.com/blog/sheet",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll_snap",
-"parentScore": 78,
-"from": "https://react-aria.adobe.com/blog/sheet",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/animation-composition",
-"parentScore": 78,
-"from": "https://react-aria.adobe.com/blog/sheet",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/overscroll-behavior",
-"parentScore": 78,
-"from": "https://react-aria.adobe.com/blog/sheet",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scroll-behavior",
-"parentScore": 78,
-"from": "https://react-aria.adobe.com/blog/sheet",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scroll-margin-top",
-"parentScore": 78,
-"from": "https://react-aria.adobe.com/blog/sheet",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scrollbar-width",
-"parentScore": 78,
-"from": "https://react-aria.adobe.com/blog/sheet",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/timeline-scope",
-"parentScore": 78,
-"from": "https://react-aria.adobe.com/blog/sheet",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/view-timeline",
-"parentScore": 78,
-"from": "https://react-aria.adobe.com/blog/sheet",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/view-timeline-inset",
-"parentScore": 78,
-"from": "https://react-aria.adobe.com/blog/sheet",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://amzn.to/3H455pr",
-"parentScore": 78,
-"from": "https://adiamond.me/",
+"from": "https://chefannfoundation.org/blog/why-flavored-milk-should-be-removed-from-school-menus",
 "parentCats": [
 "stories"
 ]
 },
 {
-"url": "https://amzn.to/3H6ViyN",
-"parentScore": 78,
-"from": "https://adiamond.me/",
+"url": "https://app.candid.org/profile/8845924/chef-ann-foundation-26-2496810?pkId=15032480-9bbb-4a44-8b0f-773e0174b589",
+"parentScore": 79,
+"from": "https://chefannfoundation.org/blog/why-flavored-milk-should-be-removed-from-school-menus",
 "parentCats": [
 "stories"
 ]
 },
 {
-"url": "https://amzn.to/3H6i7m4",
-"parentScore": 78,
-"from": "https://adiamond.me/",
+"url": "https://charitynavigator.org/ein/262496810",
+"parentScore": 79,
+"from": "https://chefannfoundation.org/blog/why-flavored-milk-should-be-removed-from-school-menus",
 "parentCats": [
 "stories"
 ]
 },
 {
-"url": "https://amzn.to/3ShUZU4",
-"parentScore": 78,
-"from": "https://adiamond.me/",
+"url": "https://coca-cola.com/us/en/about-us/faq/how-much-sugar-is-in-coca-cola",
+"parentScore": 79,
+"from": "https://chefannfoundation.org/blog/why-flavored-milk-should-be-removed-from-school-menus",
 "parentCats": [
 "stories"
 ]
 },
 {
-"url": "https://amzn.to/3YUqqYs",
-"parentScore": 78,
-"from": "https://adiamond.me/",
+"url": "https://creativecommons.org/publicdomain/mark/1.0/deed.en",
+"parentScore": 79,
+"from": "https://chefannfoundation.org/blog/why-flavored-milk-should-be-removed-from-school-menus",
+"parentCats": [
+"stories"
+]
+},
+{
+"url": "https://directories.onepercentfortheplanet.org/profile/chef-ann-foundation",
+"parentScore": 79,
+"from": "https://chefannfoundation.org/blog/why-flavored-milk-should-be-removed-from-school-menus",
+"parentCats": [
+"stories"
+]
+},
+{
+"url": "https://flickr.com/photos/usdagov",
+"parentScore": 79,
+"from": "https://chefannfoundation.org/blog/why-flavored-milk-should-be-removed-from-school-menus",
+"parentCats": [
+"stories"
+]
+},
+{
+"url": "https://flickr.com/photos/usdagov/7995807024",
+"parentScore": 79,
+"from": "https://chefannfoundation.org/blog/why-flavored-milk-should-be-removed-from-school-menus",
+"parentCats": [
+"stories"
+]
+},
+{
+"url": "https://fna.usda.gov/cn/school-nutrition-standards-updates/milk",
+"parentScore": 79,
+"from": "https://chefannfoundation.org/blog/why-flavored-milk-should-be-removed-from-school-menus",
+"parentCats": [
+"stories"
+]
+},
+{
+"url": "https://fna.usda.gov/nslp/national-school-lunch-program-nslp",
+"parentScore": 79,
+"from": "https://chefannfoundation.org/blog/why-flavored-milk-should-be-removed-from-school-menus",
+"parentCats": [
+"stories"
+]
+},
+{
+"url": "https://parkfoundation.org/",
+"parentScore": 79,
+"from": "https://chefannfoundation.org/blog/why-flavored-milk-should-be-removed-from-school-menus",
+"parentCats": [
+"stories"
+]
+},
+{
+"url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1906652",
+"parentScore": 79,
+"from": "https://chefannfoundation.org/blog/why-flavored-milk-should-be-removed-from-school-menus",
 "parentCats": [
 "stories"
 ]
@@ -2366,6 +1618,126 @@
 "parentCats": [
 "politics",
 "art"
+]
+},
+{
+"url": "https://anthropic.com/careers",
+"parentScore": 78,
+"from": "https://code.claude.com/docs/en/goal",
+"parentCats": [
+"programming"
+]
+},
+{
+"url": "https://anthropic.com/company",
+"parentScore": 78,
+"from": "https://code.claude.com/docs/en/goal",
+"parentCats": [
+"programming"
+]
+},
+{
+"url": "https://anthropic.com/economic-futures",
+"parentScore": 78,
+"from": "https://code.claude.com/docs/en/goal",
+"parentCats": [
+"programming"
+]
+},
+{
+"url": "https://anthropic.com/engineering",
+"parentScore": 78,
+"from": "https://code.claude.com/docs/en/goal",
+"parentCats": [
+"programming"
+]
+},
+{
+"url": "https://anthropic.com/events",
+"parentScore": 78,
+"from": "https://code.claude.com/docs/en/goal",
+"parentCats": [
+"programming"
+]
+},
+{
+"url": "https://anthropic.com/legal/aup",
+"parentScore": 78,
+"from": "https://code.claude.com/docs/en/goal",
+"parentCats": [
+"programming"
+]
+},
+{
+"url": "https://anthropic.com/legal/commercial-terms",
+"parentScore": 78,
+"from": "https://code.claude.com/docs/en/goal",
+"parentCats": [
+"programming"
+]
+},
+{
+"url": "https://anthropic.com/legal/consumer-terms",
+"parentScore": 78,
+"from": "https://code.claude.com/docs/en/goal",
+"parentCats": [
+"programming"
+]
+},
+{
+"url": "https://anthropic.com/legal/privacy",
+"parentScore": 78,
+"from": "https://code.claude.com/docs/en/goal",
+"parentCats": [
+"programming"
+]
+},
+{
+"url": "https://anthropic.com/news",
+"parentScore": 78,
+"from": "https://code.claude.com/docs/en/goal",
+"parentCats": [
+"programming"
+]
+},
+{
+"url": "https://anthropic.com/research",
+"parentScore": 78,
+"from": "https://code.claude.com/docs/en/goal",
+"parentCats": [
+"programming"
+]
+},
+{
+"url": "https://anthropic.com/responsible-disclosure-policy",
+"parentScore": 78,
+"from": "https://code.claude.com/docs/en/goal",
+"parentCats": [
+"programming"
+]
+},
+{
+"url": "https://anthropic.com/supported-countries",
+"parentScore": 78,
+"from": "https://code.claude.com/docs/en/goal",
+"parentCats": [
+"programming"
+]
+},
+{
+"url": "https://anthropic.com/transparency",
+"parentScore": 78,
+"from": "https://code.claude.com/docs/en/goal",
+"parentCats": [
+"programming"
+]
+},
+{
+"url": "https://claude.ai/code",
+"parentScore": 78,
+"from": "https://code.claude.com/docs/en/goal",
+"parentCats": [
+"programming"
 ]
 },
 {
@@ -5094,6 +4466,142 @@
 "from": "https://annaelbe.net/",
 "parentCats": [
 "world"
+]
+},
+{
+"url": "http://anrdoezrs.net/links/8040641/type/dlg/http://www.barnesandnoble.com/w?ean=9781538773888",
+"parentScore": 77,
+"from": "https://hachettebookgroup.com/titles/alan-sepinwall/serling/9781538773888",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "http://anrdoezrs.net/links/8040641/type/dlg/http://www.booksamillion.com/p/9781538773888",
+"parentScore": 77,
+"from": "https://hachettebookgroup.com/titles/alan-sepinwall/serling/9781538773888",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "http://target.com/s?searchTerm=9781538773888",
+"parentScore": 77,
+"from": "https://hachettebookgroup.com/titles/alan-sepinwall/serling/9781538773888",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "http://walmart.com/search?q=9781538773888",
+"parentScore": 77,
+"from": "https://hachettebookgroup.com/titles/alan-sepinwall/serling/9781538773888",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://amazon.ca/gp/product/1538773880?tag=hacboogrosit-20",
+"parentScore": 77,
+"from": "https://hachettebookgroup.com/titles/alan-sepinwall/serling/9781538773888",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://booksellers.ca/books/9781538773888",
+"parentScore": 77,
+"from": "https://hachettebookgroup.com/titles/alan-sepinwall/serling/9781538773888",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://bookshop.org/a/2344/9781538773888",
+"parentScore": 77,
+"from": "https://hachettebookgroup.com/titles/alan-sepinwall/serling/9781538773888",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://hachettebookgroupusdistribution.com/",
+"parentScore": 77,
+"from": "https://hachettebookgroup.com/titles/alan-sepinwall/serling/9781538773888",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://hachettespeakersbureau.com/",
+"parentScore": 77,
+"from": "https://hachettebookgroup.com/titles/alan-sepinwall/serling/9781538773888",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://hbgauthorresources.com/",
+"parentScore": 77,
+"from": "https://hachettebookgroup.com/titles/alan-sepinwall/serling/9781538773888",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://hbgresources.com/",
+"parentScore": 77,
+"from": "https://hachettebookgroup.com/titles/alan-sepinwall/serling/9781538773888",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://hbgusa.zendesk.com/hc/en-us/articles/360047685472-HBG-CCPA-Privacy-Rights-Tool",
+"parentScore": 77,
+"from": "https://hachettebookgroup.com/titles/alan-sepinwall/serling/9781538773888",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://hudsonbooksellers.com/book/9781538773888",
+"parentScore": 77,
+"from": "https://hachettebookgroup.com/titles/alan-sepinwall/serling/9781538773888",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://fairelepont.com/",
+"parentScore": 77,
+"from": "https://sungraphic.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://joeharrisbasketball.com/",
+"parentScore": 77,
+"from": "https://sungraphic.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://ussnimitzassociation.org/",
+"parentScore": 77,
+"from": "https://sungraphic.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://wayneblight.com/",
+"parentScore": 77,
+"from": "https://sungraphic.com/",
+"parentCats": [
+"toys"
 ]
 },
 {
@@ -8532,6 +8040,62 @@
 "from": "https://memories.gallery/",
 "parentCats": [
 "photo"
+]
+},
+{
+"url": "https://theparlorroom.my.salesforce-sites.com/ticket#/events/a0SV500000DGgWrMAL",
+"parentScore": 76,
+"from": "https://tixr.com/groups/dspshows/events/juliana-hatfield-215973",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://wordpress.com/abuse?report_url=https%3A%2F%2Fthenaturalhistorian.com",
+"parentScore": 76,
+"from": "https://thenaturalhistorian.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://wordpress.com/log-in?redirect_to=https%3A%2F%2Fr-login.wordpress.com%2Fremote-login.php%3Faction%3Dlink%26back%3Dhttps%253A%252F%252Fthenaturalhistorian.com%252F2026%252F12%252F16%252Fbankruptcy-divorce-and-silence-evangelicals-and-the-sports-betting-boom%252F",
+"parentScore": 76,
+"from": "https://thenaturalhistorian.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://wordpress.com/reader/feeds/948193",
+"parentScore": 76,
+"from": "https://thenaturalhistorian.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://simplevieweurope.com/",
+"parentScore": 76,
+"from": "https://explorewealden.co.uk/",
+"parentCats": [
+"maps"
+]
+},
+{
+"url": "https://give.sil.org/campaign/725115/donate",
+"parentScore": 76,
+"from": "https://openfontlicense.org/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://sil.org/",
+"parentScore": 76,
+"from": "https://openfontlicense.org/",
+"parentCats": [
+"toys"
 ]
 },
 {
@@ -12124,6 +11688,62 @@
 ]
 },
 {
+"url": "http://tdccbr.med.utoronto.ca/",
+"parentScore": 75,
+"from": "https://psi.toronto.edu/?q=affinity+propagation",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://academic.oup.com/bioinformatics/article/34/13/i429/5045709",
+"parentScore": 75,
+"from": "https://psi.toronto.edu/?q=affinity+propagation",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://cifar.ca/",
+"parentScore": 75,
+"from": "https://psi.toronto.edu/?q=affinity+propagation",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://ncbi.nlm.nih.gov/pubmed/29648582",
+"parentScore": 75,
+"from": "https://psi.toronto.edu/?q=affinity+propagation",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://ncbi.nlm.nih.gov/pubmed/29949959",
+"parentScore": 75,
+"from": "https://psi.toronto.edu/?q=affinity+propagation",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://rsc-src.ca/",
+"parentScore": 75,
+"from": "https://psi.toronto.edu/?q=affinity+propagation",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://vectorinstitute.ai/",
+"parentScore": 75,
+"from": "https://psi.toronto.edu/?q=affinity+propagation",
+"parentCats": [
+"toys"
+]
+},
+{
 "url": "https://dni.gov/",
 "parentScore": 74,
 "from": "https://nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/3608324/us-and-international-partners-issue-recommendations-to-secure-software-products"
@@ -15656,6 +15276,190 @@
 "from": "https://associazionelucacoscioni.it/",
 "parentCats": [
 "world",
+"toys"
+]
+},
+{
+"url": "https://cotabus.sharepoint.com/sites/theloop",
+"parentScore": 74,
+"from": "https://cota.com/riding-cota/how-to-ride",
+"parentCats": [
+"photo"
+]
+},
+{
+"url": "https://go.elerts.com/cota",
+"parentScore": 74,
+"from": "https://cota.com/riding-cota/how-to-ride",
+"parentCats": [
+"photo"
+]
+},
+{
+"url": "https://govdeals.com/index.cfm?agency=102&category=00&fa=Main.AdvSearchResultsNew&kWordSelect=2&locationType=state&searchPg=Classic&sortBy=ad&timing=bySimple&timingWithin=1",
+"parentScore": 74,
+"from": "https://cota.com/riding-cota/how-to-ride",
+"parentCats": [
+"photo"
+]
+},
+{
+"url": "https://help.transitapp.com/article/91-what-is-go-crowdsourcing",
+"parentScore": 74,
+"from": "https://cota.com/riding-cota/how-to-ride",
+"parentCats": [
+"photo"
+]
+},
+{
+"url": "https://linkuscolumbus.com/",
+"parentScore": 74,
+"from": "https://cota.com/riding-cota/how-to-ride",
+"parentCats": [
+"photo"
+]
+},
+{
+"url": "https://mingle-portal.inforcloudsuite.com/COTA_PRD",
+"parentScore": 74,
+"from": "https://cota.com/riding-cota/how-to-ride",
+"parentCats": [
+"photo"
+]
+},
+{
+"url": "https://transitapp.com/",
+"parentScore": 74,
+"from": "https://cota.com/riding-cota/how-to-ride",
+"parentCats": [
+"photo"
+]
+},
+{
+"url": "https://ccad.edu/",
+"parentScore": 74,
+"from": "https://ccad.ecampus.com/",
+"parentCats": [
+"art"
+]
+},
+{
+"url": "https://get.adobe.com/reader",
+"parentScore": 74,
+"from": "https://ccad.ecampus.com/",
+"parentCats": [
+"art"
+]
+},
+{
+"url": "https://ignet.gov/",
+"parentScore": 74,
+"from": "https://oig.hhs.gov/",
+"parentCats": [
+"politics"
+]
+},
+{
+"url": "https://npdb.hrsa.gov/",
+"parentScore": 74,
+"from": "https://oig.hhs.gov/",
+"parentCats": [
+"politics"
+]
+},
+{
+"url": "http://hilltownfamilies.org/",
+"parentScore": 74,
+"from": "https://greenriverfestival.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "http://nepm.org/",
+"parentScore": 74,
+"from": "https://greenriverfestival.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "http://wrsi.com/",
+"parentScore": 74,
+"from": "https://greenriverfestival.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://1911established.com/",
+"parentScore": 74,
+"from": "https://greenriverfestival.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://amherstbrewing.com/",
+"parentScore": 74,
+"from": "https://greenriverfestival.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://athleticbrewing.com/",
+"parentScore": 74,
+"from": "https://greenriverfestival.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://cashortrade.org/green-river-festival-tickets/event/4ef53cf7-62d1-4656-aabf-0e8e113baba0",
+"parentScore": 74,
+"from": "https://greenriverfestival.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://charlemont.org/",
+"parentScore": 74,
+"from": "https://greenriverfestival.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://conklinoffice.com/",
+"parentScore": 74,
+"from": "https://greenriverfestival.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://crewfare.com/events/green-river-festival-27",
+"parentScore": 74,
+"from": "https://greenriverfestival.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://deansbeans.com/",
+"parentScore": 74,
+"from": "https://greenriverfestival.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://fox-pest.com/locations/massachusetts/springfield",
+"parentScore": 74,
+"from": "https://greenriverfestival.com/",
+"parentCats": [
 "toys"
 ]
 },
@@ -19639,6 +19443,141 @@
 "from": "https://lefred.be/",
 "parentCats": [
 "programming"
+]
+},
+{
+"url": "https://addtoany.com/add_to/email?linkname=Neo-Siege%3A+The+State+as+Its+Own+Jailer&linkurl=https%3A%2F%2Fwww.camrea.org%2F2026%2F11%2F09%2Fneo-siege-the-state-as-its-own-jailer%2F",
+"parentScore": 73,
+"from": "https://camrea.org/",
+"parentCats": [
+"toys",
+"dataviz"
+]
+},
+{
+"url": "https://addtoany.com/add_to/email?linkname=Political+Realignment+Through+Machination&linkurl=https%3A%2F%2Fwww.camrea.org%2F2026%2F12%2F02%2Fpolitical-realignment-through-machination%2F",
+"parentScore": 73,
+"from": "https://camrea.org/",
+"parentCats": [
+"toys",
+"dataviz"
+]
+},
+{
+"url": "https://addtoany.com/add_to/email?linkname=Quantum+Warfare%3A+The+Redistribution+of+Uncertainty&linkurl=https%3A%2F%2Fwww.camrea.org%2F2026%2F12%2F07%2Fquantum-warfare-the-redistribution-of-uncertainty%2F",
+"parentScore": 73,
+"from": "https://camrea.org/",
+"parentCats": [
+"toys",
+"dataviz"
+]
+},
+{
+"url": "https://addtoany.com/add_to/email?linkname=Russia%E2%80%99s+War+of+a+Thousand+Cuts&linkurl=https%3A%2F%2Fwww.camrea.org%2F2026%2F10%2F20%2Frussias-war-of-a-thousand-cuts%2F",
+"parentScore": 73,
+"from": "https://camrea.org/",
+"parentCats": [
+"toys",
+"dataviz"
+]
+},
+{
+"url": "https://addtoany.com/add_to/email?linkname=Strategic+Equilibrium%3A+The+Dynamics+of+Strategic+Mobility&linkurl=https%3A%2F%2Fwww.camrea.org%2F2026%2F12%2F16%2Fstrategic-equilibrium-the-dynamics-of-strategic-mobility%2F",
+"parentScore": 73,
+"from": "https://camrea.org/",
+"parentCats": [
+"toys",
+"dataviz"
+]
+},
+{
+"url": "https://addtoany.com/add_to/email?linkname=The+Decapitation+Carousel+of+Iran&linkurl=https%3A%2F%2Fwww.camrea.org%2F2026%2F08%2F18%2Fthe-decapitation-carousel%2F",
+"parentScore": 73,
+"from": "https://camrea.org/",
+"parentCats": [
+"toys",
+"dataviz"
+]
+},
+{
+"url": "https://addtoany.com/add_to/email?linkname=The+Eagle+May+Have+Fleas%3A+Military+Leaders+Warn+Hegseth+Against+Extending+Iran+War+Operations&linkurl=https%3A%2F%2Fwww.camrea.org%2F2026%2F09%2F01%2Fthe-eagle-may-have-fleas-military-leaders-warn-hegseth-against-extending-iran-war-operations%2F",
+"parentScore": 73,
+"from": "https://camrea.org/",
+"parentCats": [
+"toys",
+"dataviz"
+]
+},
+{
+"url": "https://addtoany.com/add_to/email?linkname=The+Monsters+Are+Due+on+Maple+Street%3A+The+Strategic+Value+of+Chaos+in+Wait&linkurl=https%3A%2F%2Fwww.camrea.org%2F2026%2F11%2F02%2Fthe-monsters-are-due-on-maple-street-the-strategic-value-of-chaos-in-wait%2F",
+"parentScore": 73,
+"from": "https://camrea.org/",
+"parentCats": [
+"toys",
+"dataviz"
+]
+},
+{
+"url": "https://addtoany.com/add_to/email?linkname=The+Phantom+Invasion+of+Iran%3F&linkurl=https%3A%2F%2Fwww.camrea.org%2F2026%2F07%2F23%2Fthe-phantom-invasion-of-iran%2F",
+"parentScore": 73,
+"from": "https://camrea.org/",
+"parentCats": [
+"toys",
+"dataviz"
+]
+},
+{
+"url": "https://addtoany.com/add_to/email?linkname=The+Russian-Ukrainian+War%3A+The+Politics+of+a+Complex+Peace&linkurl=https%3A%2F%2Fwww.camrea.org%2F2026%2F11%2F18%2Fthe-russian-ukrainian-war-the-politics-of-a-complex-peace%2F",
+"parentScore": 73,
+"from": "https://camrea.org/",
+"parentCats": [
+"toys",
+"dataviz"
+]
+},
+{
+"url": "https://addtoany.com/add_to/facebook?linkname=Neo-Siege%3A+The+State+as+Its+Own+Jailer&linkurl=https%3A%2F%2Fwww.camrea.org%2F2026%2F11%2F09%2Fneo-siege-the-state-as-its-own-jailer%2F",
+"parentScore": 73,
+"from": "https://camrea.org/",
+"parentCats": [
+"toys",
+"dataviz"
+]
+},
+{
+"url": "https://addtoany.com/add_to/facebook?linkname=Political+Realignment+Through+Machination&linkurl=https%3A%2F%2Fwww.camrea.org%2F2026%2F12%2F02%2Fpolitical-realignment-through-machination%2F",
+"parentScore": 73,
+"from": "https://camrea.org/",
+"parentCats": [
+"toys",
+"dataviz"
+]
+},
+{
+"url": "https://addtoany.com/add_to/facebook?linkname=Quantum+Warfare%3A+The+Redistribution+of+Uncertainty&linkurl=https%3A%2F%2Fwww.camrea.org%2F2026%2F12%2F07%2Fquantum-warfare-the-redistribution-of-uncertainty%2F",
+"parentScore": 73,
+"from": "https://camrea.org/",
+"parentCats": [
+"toys",
+"dataviz"
+]
+},
+{
+"url": "https://addtoany.com/add_to/facebook?linkname=Russia%E2%80%99s+War+of+a+Thousand+Cuts&linkurl=https%3A%2F%2Fwww.camrea.org%2F2026%2F10%2F20%2Frussias-war-of-a-thousand-cuts%2F",
+"parentScore": 73,
+"from": "https://camrea.org/",
+"parentCats": [
+"toys",
+"dataviz"
+]
+},
+{
+"url": "https://addtoany.com/add_to/facebook?linkname=Strategic+Equilibrium%3A+The+Dynamics+of+Strategic+Mobility&linkurl=https%3A%2F%2Fwww.camrea.org%2F2026%2F12%2F16%2Fstrategic-equilibrium-the-dynamics-of-strategic-mobility%2F",
+"parentScore": 73,
+"from": "https://camrea.org/",
+"parentCats": [
+"toys",
+"dataviz"
 ]
 },
 {
@@ -23737,6 +23676,110 @@
 ]
 },
 {
+"url": "https://codeberg.org/krusynth",
+"parentScore": 72,
+"from": "https://billhunt.dev/",
+"parentCats": [
+"music"
+]
+},
+{
+"url": "https://digitalpolicy.us/",
+"parentScore": 72,
+"from": "https://billhunt.dev/",
+"parentCats": [
+"music"
+]
+},
+{
+"url": "https://infrequently.org/2025/06/conferences-clarity-and-smokescreens",
+"parentScore": 72,
+"from": "https://billhunt.dev/",
+"parentCats": [
+"music"
+]
+},
+{
+"url": "https://jekyllrb.com/",
+"parentScore": 72,
+"from": "https://billhunt.dev/",
+"parentCats": [
+"music"
+]
+},
+{
+"url": "https://job.hunt.works/",
+"parentScore": 72,
+"from": "https://billhunt.dev/",
+"parentCats": [
+"music"
+]
+},
+{
+"url": "https://mastodon.publicinterest.town/@krusynth",
+"parentScore": 72,
+"from": "https://billhunt.dev/",
+"parentCats": [
+"music"
+]
+},
+{
+"url": "https://mauviel-usa.com/products/mauviel-msteel-black-carbon-steel-round-frying-pan-with-iron-handle",
+"parentScore": 72,
+"from": "https://billhunt.dev/",
+"parentCats": [
+"music"
+]
+},
+{
+"url": "https://usajobs.gov/job/889294900",
+"parentScore": 72,
+"from": "https://billhunt.dev/",
+"parentCats": [
+"music"
+]
+},
+{
+"url": "https://usajobs.gov/job/889638000",
+"parentScore": 72,
+"from": "https://billhunt.dev/",
+"parentCats": [
+"music"
+]
+},
+{
+"url": "https://usajobs.gov/job/889832200",
+"parentScore": 72,
+"from": "https://billhunt.dev/",
+"parentCats": [
+"music"
+]
+},
+{
+"url": "https://webring.obeythesystem.com/",
+"parentScore": 72,
+"from": "https://billhunt.dev/",
+"parentCats": [
+"music"
+]
+},
+{
+"url": "https://webring.obeythesystem.com/page?=next",
+"parentScore": 72,
+"from": "https://billhunt.dev/",
+"parentCats": [
+"music"
+]
+},
+{
+"url": "https://webring.obeythesystem.com/page?=previous",
+"parentScore": 72,
+"from": "https://billhunt.dev/",
+"parentCats": [
+"music"
+]
+},
+{
 "url": "https://chowdsp.com/products.html",
 "parentScore": 71,
 "from": "https://surge-synthesizer.github.io/"
@@ -24155,50 +24198,5 @@
 "url": "https://clutch.engineering/",
 "parentScore": 71,
 "from": "https://osmfoundation.org/wiki/Corporate_Members"
-},
-{
-"url": "https://creativecommons.org/licenses/by-sa/2.0",
-"parentScore": 71,
-"from": "https://osmfoundation.org/wiki/Corporate_Members"
-},
-{
-"url": "https://cvp.at/",
-"parentScore": 71,
-"from": "https://osmfoundation.org/wiki/Corporate_Members"
-},
-{
-"url": "https://datacentermap.com/",
-"parentScore": 71,
-"from": "https://osmfoundation.org/wiki/Corporate_Members"
-},
-{
-"url": "https://discoverpassenger.com/",
-"parentScore": 71,
-"from": "https://osmfoundation.org/wiki/Corporate_Members"
-},
-{
-"url": "https://elastic.co/",
-"parentScore": 71,
-"from": "https://osmfoundation.org/wiki/Corporate_Members"
-},
-{
-"url": "https://en.mapy.cz/",
-"parentScore": 71,
-"from": "https://osmfoundation.org/wiki/Corporate_Members"
-},
-{
-"url": "https://esmartcontrol.com/",
-"parentScore": 71,
-"from": "https://osmfoundation.org/wiki/Corporate_Members"
-},
-{
-"url": "https://ferrygogo.com/",
-"parentScore": 71,
-"from": "https://osmfoundation.org/wiki/Corporate_Members"
-},
-{
-"url": "https://calendar.live.com/?WT.mc_id=O16_BingHP",
-"parentScore": 71,
-"from": "https://bing.com/?form=000010"
 }
 ]
