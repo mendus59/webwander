@@ -1,1369 +1,1034 @@
 [
 {
-"url": "https://aam.org.au/",
-"parentScore": 89,
-"from": "https://nottheirstotake.com.au/",
+"url": "http://bittooth.blogspot.com/",
+"parentScore": 94,
+"from": "https://johncarlosbaez.wordpress.com/",
 "parentCats": [
-"music",
-"stories",
-"toys"
-]
-},
-{
-"url": "https://ampal.com.au/",
-"parentScore": 89,
-"from": "https://nottheirstotake.com.au/",
-"parentCats": [
-"music",
-"stories",
-"toys"
-]
-},
-{
-"url": "https://anzsa.film/",
-"parentScore": 89,
-"from": "https://nottheirstotake.com.au/",
-"parentCats": [
-"music",
-"stories",
-"toys"
-]
-},
-{
-"url": "https://apraamcos.com.au/",
-"parentScore": 89,
-"from": "https://nottheirstotake.com.au/",
-"parentCats": [
-"music",
-"stories",
-"toys"
-]
-},
-{
-"url": "https://asauthors.org/",
-"parentScore": 89,
-"from": "https://nottheirstotake.com.au/",
-"parentCats": [
-"music",
-"stories",
-"toys"
-]
-},
-{
-"url": "https://elevenmusic.com/",
-"parentScore": 89,
-"from": "https://nottheirstotake.com.au/",
-"parentCats": [
-"music",
-"stories",
-"toys"
-]
-},
-{
-"url": "https://freetv.com.au/",
-"parentScore": 89,
-"from": "https://nottheirstotake.com.au/",
-"parentCats": [
-"music",
-"stories",
-"toys"
-]
-},
-{
-"url": "https://publishers.asn.au/",
-"parentScore": 89,
-"from": "https://nottheirstotake.com.au/",
-"parentCats": [
-"music",
-"stories",
-"toys"
-]
-},
-{
-"url": "https://screenproducers.org.au/",
-"parentScore": 89,
-"from": "https://nottheirstotake.com.au/",
-"parentCats": [
-"music",
-"stories",
-"toys"
-]
-},
-{
-"url": "https://visualarts.net.au/",
-"parentScore": 89,
-"from": "https://nottheirstotake.com.au/",
-"parentCats": [
-"music",
-"stories",
-"toys"
-]
-},
-{
-"url": "https://aaronrlinsdau.com/sera/black-ice",
-"parentScore": 88,
-"from": "https://ncexped.com/",
-"parentCats": [
+"toys",
 "photo"
 ]
 },
 {
-"url": "https://sastrugipress.com/product/the-denali-expedition-bundle",
-"parentScore": 88,
-"from": "https://ncexped.com/",
+"url": "http://bravenewclimate.com/",
+"parentScore": 94,
+"from": "https://johncarlosbaez.wordpress.com/",
 "parentCats": [
+"toys",
 "photo"
 ]
 },
 {
-"url": "https://store.aaronrlinsdau.com/products/the-denali-expedition-bundle-ebook",
-"parentScore": 88,
-"from": "https://ncexped.com/",
+"url": "http://e360.yale.edu/",
+"parentScore": 94,
+"from": "https://johncarlosbaez.wordpress.com/",
 "parentCats": [
+"toys",
 "photo"
 ]
 },
 {
-"url": "https://store.aaronrlinsdau.com/products/the-motivated-amateur-s-guide-to-winter-camping",
-"parentScore": 88,
-"from": "https://ncexped.com/",
+"url": "http://easterbrook.ca/steve",
+"parentScore": 94,
+"from": "https://johncarlosbaez.wordpress.com/",
 "parentCats": [
+"toys",
 "photo"
 ]
 },
 {
-"url": "https://themescaliber.com/products/free-law-firm-wordpress-theme",
-"parentScore": 88,
-"from": "https://ncexped.com/",
+"url": "http://en.support.wordpress.com/latex",
+"parentScore": 94,
+"from": "https://johncarlosbaez.wordpress.com/",
 "parentCats": [
+"toys",
 "photo"
 ]
 },
 {
-"url": "https://wordpress.com/abuse?report_url=https%3A%2F%2Fthewellreadfish.com",
-"parentScore": 88,
-"from": "https://thewellreadfish.com/",
+"url": "http://en.wikibooks.org/wiki/LaTeX/Mathematics",
+"parentScore": 94,
+"from": "https://johncarlosbaez.wordpress.com/",
 "parentCats": [
-"stories",
+"toys",
+"photo"
+]
+},
+{
+"url": "http://math.ucr.edu/home/baez",
+"parentScore": 94,
+"from": "https://johncarlosbaez.wordpress.com/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "http://physics.ucsd.edu/do-the-math",
+"parentScore": 94,
+"from": "https://johncarlosbaez.wordpress.com/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "http://planet3.org/",
+"parentScore": 94,
+"from": "https://johncarlosbaez.wordpress.com/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "http://realclimate.org/",
+"parentScore": 94,
+"from": "https://johncarlosbaez.wordpress.com/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "http://scienceofdoom.com/",
+"parentScore": 94,
+"from": "https://johncarlosbaez.wordpress.com/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "http://westy31.nl/",
+"parentScore": 94,
+"from": "https://johncarlosbaez.wordpress.com/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://alpo.ge/remark.pdf",
+"parentScore": 94,
+"from": "https://johncarlosbaez.wordpress.com/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://ams.org/bull/2017-54-04/S0273-0979-2017-01588-1",
+"parentScore": 94,
+"from": "https://johncarlosbaez.wordpress.com/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://codeberg.org/Ransei/StarForge-GUI",
+"parentScore": 92,
+"from": "https://ransei.neocities.org/home",
+"parentCats": [
+"games",
+"toys"
+]
+},
+{
+"url": "https://codeberg.org/Ransei/StarForge/src/branch/main/releases/v1.2",
+"parentScore": 92,
+"from": "https://ransei.neocities.org/home",
+"parentCats": [
+"games",
+"toys"
+]
+},
+{
+"url": "https://handmade-hearts.org/",
+"parentScore": 92,
+"from": "https://ransei.neocities.org/home",
+"parentCats": [
+"games",
+"toys"
+]
+},
+{
+"url": "https://hotlinewebring.club/RanseisVoid/next",
+"parentScore": 92,
+"from": "https://ransei.neocities.org/home",
+"parentCats": [
+"games",
+"toys"
+]
+},
+{
+"url": "https://hotlinewebring.club/RanseisVoid/previous",
+"parentScore": 92,
+"from": "https://ransei.neocities.org/home",
+"parentCats": [
+"games",
+"toys"
+]
+},
+{
+"url": "https://pixeldreams.tokyo/cgi-bin/webring.cgi",
+"parentScore": 92,
+"from": "https://ransei.neocities.org/home",
+"parentCats": [
+"games",
+"toys"
+]
+},
+{
+"url": "https://pixeldreams.tokyo/cgi-bin/webring.cgi?after=https%3A%2F%2Fransei.neocities.org%2F",
+"parentScore": 92,
+"from": "https://ransei.neocities.org/home",
+"parentCats": [
+"games",
+"toys"
+]
+},
+{
+"url": "https://pixeldreams.tokyo/cgi-bin/webring.cgi?before=https%3A%2F%2Fransei.neocities.org%2F",
+"parentScore": 92,
+"from": "https://ransei.neocities.org/home",
+"parentCats": [
+"games",
+"toys"
+]
+},
+{
+"url": "https://void-template.neocities.org/",
+"parentScore": 92,
+"from": "https://ransei.neocities.org/home",
+"parentCats": [
+"games",
+"toys"
+]
+},
+{
+"url": "https://webmasterwebring.netlify.app/",
+"parentScore": 92,
+"from": "https://ransei.neocities.org/home",
+"parentCats": [
+"games",
+"toys"
+]
+},
+{
+"url": "https://webring.dinhe.net/next/https://ransei.neocities.org/home",
+"parentScore": 92,
+"from": "https://ransei.neocities.org/home",
+"parentCats": [
+"games",
+"toys"
+]
+},
+{
+"url": "https://webring.dinhe.net/prev/https://ransei.neocities.org/home",
+"parentScore": 92,
+"from": "https://ransei.neocities.org/home",
+"parentCats": [
+"games",
+"toys"
+]
+},
+{
+"url": "https://gmcsubscriptions.com/product/teen-breathe",
+"parentScore": 90,
+"from": "https://teenbreathe.co.uk/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://gmcsubscriptions.com/product/breathe",
+"parentScore": 88,
+"from": "https://breathemagazine.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://justswimmag.com/",
+"parentScore": 88,
+"from": "https://breathemagazine.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://geoguessr.support/",
+"parentScore": 88,
+"from": "https://geoguessr.com/",
+"parentCats": [
+"games",
+"toys",
+"world"
+]
+},
+{
+"url": "http://truman.edu/",
+"parentScore": 86,
+"from": "https://packitforwarding.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://cisco.com/c/en/us/training-events/events-webinars/influencer-hub/blog-awards.html",
+"parentScore": 86,
+"from": "https://packitforwarding.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://drakeburningbridgesvideo.com/",
+"parentScore": 86,
+"from": "https://packitforwarding.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://gravatar.com/byte228",
+"parentScore": 86,
+"from": "https://packitforwarding.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://packetpushers.net/",
+"parentScore": 86,
+"from": "https://packitforwarding.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://themescaliber.com/products/advance-it-company",
+"parentScore": 86,
+"from": "https://packitforwarding.com/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://ticketsource.co.uk/nottinghamsymphonyorchestra",
+"parentScore": 84,
+"from": "https://nottinghamsymphony.org.uk/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://ticketsource.com/nottinghamsymphonyorchestra",
+"parentScore": 84,
+"from": "https://nottinghamsymphony.org.uk/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "http://beerstein.net/",
+"parentScore": 83,
+"from": "https://stein-collectors.org/the-reading-room",
+"parentCats": [
+"food",
+"toys"
+]
+},
+{
+"url": "http://hbsteins.blogspot.ca/",
+"parentScore": 83,
+"from": "https://stein-collectors.org/the-reading-room",
+"parentCats": [
+"food",
+"toys"
+]
+},
+{
+"url": "http://mysteincollection.com/",
+"parentScore": 83,
+"from": "https://stein-collectors.org/the-reading-room",
+"parentCats": [
+"food",
+"toys"
+]
+},
+{
+"url": "http://segalla.ch/",
+"parentScore": 83,
+"from": "https://stein-collectors.org/the-reading-room",
+"parentCats": [
+"food",
+"toys"
+]
+},
+{
+"url": "http://steinmarks.co.uk/",
+"parentScore": 83,
+"from": "https://stein-collectors.org/the-reading-room",
+"parentCats": [
+"food",
+"toys"
+]
+},
+{
+"url": "https://reservistenkrug.gallery/en",
+"parentScore": 83,
+"from": "https://stein-collectors.org/the-reading-room",
+"parentCats": [
+"food",
+"toys"
+]
+},
+{
+"url": "https://steveonsteins.com/",
+"parentScore": 83,
+"from": "https://stein-collectors.org/the-reading-room",
+"parentCats": [
+"food",
+"toys"
+]
+},
+{
+"url": "https://aes.dk/english",
+"parentScore": 83,
+"from": "https://workplacedenmark.dk/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://at.dk/en/about-us/about-the-wea",
+"parentScore": 83,
+"from": "https://workplacedenmark.dk/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://businessindenmark.virk.dk/",
+"parentScore": 83,
+"from": "https://workplacedenmark.dk/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://businessindenmark.virk.dk/guidance/services-contact-point/how-to-perform-temporary-work-in-denmark",
+"parentScore": 83,
+"from": "https://workplacedenmark.dk/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://danishroadtrafficauthority.dk/",
+"parentScore": 83,
+"from": "https://workplacedenmark.dk/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://europa.eu/youreurope/business/human-resources/posted-workers/posting-staff-abroad/index_en.htm",
+"parentScore": 83,
+"from": "https://workplacedenmark.dk/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://europa.eu/youreurope/index_en.htm",
+"parentScore": 83,
+"from": "https://workplacedenmark.dk/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://lifeindenmark.dk/",
+"parentScore": 83,
+"from": "https://workplacedenmark.dk/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://sktst.dk/english",
+"parentScore": 83,
+"from": "https://workplacedenmark.dk/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "https://was.digst.dk/workplacedenmark-dk",
+"parentScore": 83,
+"from": "https://workplacedenmark.dk/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "http://apnm.org/campaigns/beavers/training_video.php",
+"parentScore": 83,
+"from": "https://martinezbeavers.org/",
+"parentCats": [
 "nature",
-"toys"
+"toys",
+"photo"
 ]
 },
 {
-"url": "https://wordpress.com/log-in?redirect_to=https%3A%2F%2Fr-login.wordpress.com%2Fremote-login.php%3Faction%3Dlink%26back%3Dhttps%253A%252F%252Fthewellreadfish.com%252F2026%252F12%252F23%252Fa-mothers-secret-by-gabrielle-meyer%252F",
-"parentScore": 88,
-"from": "https://thewellreadfish.com/",
+"url": "http://beaver.joewheaton.org/",
+"parentScore": 83,
+"from": "https://martinezbeavers.org/",
 "parentCats": [
-"stories",
 "nature",
-"toys"
+"toys",
+"photo"
 ]
 },
 {
-"url": "https://wordpress.com/reader/feeds/143213035",
-"parentScore": 88,
-"from": "https://thewellreadfish.com/",
+"url": "http://beaverdeceivers.com/",
+"parentScore": 83,
+"from": "https://martinezbeavers.org/",
 "parentCats": [
-"stories",
 "nature",
-"toys"
+"toys",
+"photo"
 ]
 },
 {
-"url": "https://dither-doc.netlify.app/",
-"parentScore": 88,
-"from": "https://dither-lang.netlify.app/",
+"url": "http://beaversnw.org/",
+"parentScore": 83,
+"from": "https://martinezbeavers.org/",
+"parentCats": [
+"nature",
+"toys",
+"photo"
+]
+},
+{
+"url": "http://beaversolutions.com/",
+"parentScore": 83,
+"from": "https://martinezbeavers.org/",
+"parentCats": [
+"nature",
+"toys",
+"photo"
+]
+},
+{
+"url": "http://beaversontheotter.org/",
+"parentScore": 83,
+"from": "https://martinezbeavers.org/",
+"parentCats": [
+"nature",
+"toys",
+"photo"
+]
+},
+{
+"url": "http://beaverstatewildlifesolutions.com/",
+"parentScore": 83,
+"from": "https://martinezbeavers.org/",
+"parentCats": [
+"nature",
+"toys",
+"photo"
+]
+},
+{
+"url": "http://beaversww.org/",
+"parentScore": 83,
+"from": "https://martinezbeavers.org/",
+"parentCats": [
+"nature",
+"toys",
+"photo"
+]
+},
+{
+"url": "http://bobarnebeck.com/",
+"parentScore": 83,
+"from": "https://martinezbeavers.org/",
+"parentCats": [
+"nature",
+"toys",
+"photo"
+]
+},
+{
+"url": "http://ecosystemengineers.wordpress.com/",
+"parentScore": 83,
+"from": "https://martinezbeavers.org/",
+"parentCats": [
+"nature",
+"toys",
+"photo"
+]
+},
+{
+"url": "http://freedom-here-and-now.com/foxcreek/beaver.html",
+"parentScore": 83,
+"from": "https://martinezbeavers.org/",
+"parentCats": [
+"nature",
+"toys",
+"photo"
+]
+},
+{
+"url": "http://grandcanyontrust.org/utah/forests_actions_beaver_project-info.php",
+"parentScore": 83,
+"from": "https://martinezbeavers.org/",
+"parentCats": [
+"nature",
+"toys",
+"photo"
+]
+},
+{
+"url": "http://kellscraft.com/RomanceoftheBeaver/RomanceoftheBeaverContentPage.html",
+"parentScore": 83,
+"from": "https://martinezbeavers.org/",
+"parentCats": [
+"nature",
+"toys",
+"photo"
+]
+},
+{
+"url": "http://landscouncil.org/beaversolution/links.asp",
+"parentScore": 83,
+"from": "https://martinezbeavers.org/",
+"parentCats": [
+"nature",
+"toys",
+"photo"
+]
+},
+{
+"url": "http://methowsalmon.org/beaverproject.html",
+"parentScore": 83,
+"from": "https://martinezbeavers.org/",
+"parentCats": [
+"nature",
+"toys",
+"photo"
+]
+},
+{
+"url": "https://tech.lgbt/@admer",
+"parentScore": 83,
+"from": "https://microfox.dev/blog/12-09-btx",
 "parentCats": [
 "programming",
-"toys"
-]
-},
-{
-"url": "http://uta-feinstein.com/",
-"parentScore": 87,
-"from": "https://explainingmaths.wordpress.com/",
-"parentCats": [
-"math",
-"toys"
-]
-},
-{
-"url": "https://explaining-maths.blogspot.com/",
-"parentScore": 87,
-"from": "https://explainingmaths.wordpress.com/",
-"parentCats": [
-"math",
-"toys"
-]
-},
-{
-"url": "https://explaining-maths.blogspot.com/2024/12/a-rule-of-thumb-for-when-to-use-ratio.html",
-"parentScore": 87,
-"from": "https://explainingmaths.wordpress.com/",
-"parentCats": [
-"math",
-"toys"
-]
-},
-{
-"url": "https://explainingmaths.files.wordpress.com/2022/07/warning-stripes-close-up.jpg",
-"parentScore": 87,
-"from": "https://explainingmaths.wordpress.com/",
-"parentCats": [
-"math",
-"toys"
-]
-},
-{
-"url": "https://nottinghamsymphony.org.uk/",
-"parentScore": 87,
-"from": "https://explainingmaths.wordpress.com/",
-"parentCats": [
-"math",
-"toys"
-]
-},
-{
-"url": "https://wordpress.com/abuse?report_url=https%3A%2F%2Fexplainingmaths.wordpress.com",
-"parentScore": 87,
-"from": "https://explainingmaths.wordpress.com/",
-"parentCats": [
-"math",
-"toys"
-]
-},
-{
-"url": "https://wordpress.com/log-in?redirect_to=https%3A%2F%2Fexplainingmaths.wordpress.com%2F2026%2F12%2F12%2Flatest-posts-on-my-blogger-blog-12-12-26-the-algebra-of-limits-for-sequences-of-real-numbers-a-bootstrap-approach%2F&signup_flow=account",
-"parentScore": 87,
-"from": "https://explainingmaths.wordpress.com/",
-"parentCats": [
-"math",
-"toys"
-]
-},
-{
-"url": "https://wordpress.com/reader/feeds/83393",
-"parentScore": 87,
-"from": "https://explainingmaths.wordpress.com/",
-"parentCats": [
-"math",
-"toys"
-]
-},
-{
-"url": "https://bonhams.com/auction/28730/lot/126/azemmour-embroidery-and-five-other-early-mediterranean-textiles-morocco-spain-italy-and-sicilysardinia-various-sizes",
-"parentScore": 86,
-"from": "https://string-or-nothing.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://clevelandart.org/art/1929.843",
-"parentScore": 86,
-"from": "https://string-or-nothing.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://collections.mfa.org/objects/68407/tent-stitch?ctx=4b923968-ddd5-426e-a76c-6afa55e9b949&idx=229",
-"parentScore": 86,
-"from": "https://string-or-nothing.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://collections.vam.ac.uk/item/O70740/sampler-unknown",
-"parentScore": 86,
-"from": "https://string-or-nothing.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://cowsoutside.com/shop/cheeses/5",
-"parentScore": 86,
-"from": "https://string-or-nothing.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://epicurious.com/recipes/food/views/hazelnut-panforte-233420",
-"parentScore": 86,
-"from": "https://string-or-nothing.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://invaluable.com/auction-lot/une-exceptionnelle-et-rare-broderie-dite-telmita--35-c-4bb4ceca32",
-"parentScore": 86,
-"from": "https://string-or-nothing.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://kbsalazar.wordpress.com/wp-login.php",
-"parentScore": 86,
-"from": "https://string-or-nothing.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://patternmakercharts.blogspot.com/",
-"parentScore": 86,
-"from": "https://string-or-nothing.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://patternmakercharts.blogspot.com/2009/08/sajou-n-4.html",
-"parentScore": 86,
-"from": "https://string-or-nothing.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://patternmakercharts.blogspot.com/2010/03/sajou-no-7.html",
-"parentScore": 86,
-"from": "https://string-or-nothing.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://wordpress.com/abuse?report_url=https%3A%2F%2Fstring-or-nothing.com",
-"parentScore": 86,
-"from": "https://string-or-nothing.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://bloomsburyvisualarts.com/home",
-"parentScore": 85,
-"from": "https://catnormoyle.com/",
-"parentCats": [
-"art",
-"toys",
 "dataviz"
 ]
 },
 {
-"url": "https://designincubation.com/publications/colloquium/design-incubation-colloquium-12-3-virtual-summer",
-"parentScore": 85,
-"from": "https://catnormoyle.com/",
-"parentCats": [
-"art",
-"toys",
-"dataviz"
-]
-},
-{
-"url": "https://nam02.safelinks.protection.outlook.com/?data=05%7C02%7Cnormoylec18%40ecu.edu%7Cb7a283e5b1e24d72cc8908dea1b792a5%7C17143cbb385c4c45a36ac65b72e3eae8%7C0%7C0%7C639126006992275614%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&reserved=0&sdata=pYFbMX%2FaAuFKd%2BvqWeEiLAWLlUBSFROKx1dH1Lmy6mU%3D&url=https%3A%2F%2Furl6649.tandfonline.com%2Fls%2Fclick%3Fupn%3Du001.Z4WTLvhKhuNdT-2BZ6FY7pIE1qPnuAh-2BFdltgJIae950BfKiA8F5Txait-2BTEJPg7fo9hv4Mt-2Bwti7v9eDWQ8bVp-2BDYtOr77mA99pj4byUCA80-3D3M4g_ipSSZcagzz2piekyCfU2Uevy-2BELjxZNQEdseGEF8gxujw8l-2BFZtzXgiu9z84-2FhTbVT0Qpwus1JgaqoEgx-2FWYjMlhWZ1YGRmusb11VjapBg94LOfLXYZ6L3tLYqcPGXf-2B3q58iJN4NqdXvu5lKC6czl6ZNrVvvRvq2JtfdoI2dKsOjoTtisSRNA1EcA-2BPBKZGIqqKI5rm1Bqq73Cl7zWF6PwjUl3ozO4JhN7TyKz5E64CqEM-2FSs5bvpdWYzEhID6FP0TP5rJVuPRacCF9fJZXLjElMeLyVYKY5VsWTwF4mX0-3D",
-"parentScore": 85,
-"from": "https://catnormoyle.com/",
-"parentCats": [
-"art",
-"toys",
-"dataviz"
-]
-},
-{
-"url": "https://pittcountyarts.org/artists/grants/artist-support-grants",
-"parentScore": 85,
-"from": "https://catnormoyle.com/",
-"parentCats": [
-"art",
-"toys",
-"dataviz"
-]
-},
-{
-"url": "https://secacart.org/page/WinstonSalem2026",
-"parentScore": 85,
-"from": "https://catnormoyle.com/",
-"parentCats": [
-"art",
-"toys",
-"dataviz"
-]
-},
-{
-"url": "https://typecon.com/education-forum-2026",
-"parentScore": 85,
-"from": "https://catnormoyle.com/",
-"parentCats": [
-"art",
-"toys",
-"dataviz"
-]
-},
-{
-"url": "http://fsr.live/",
-"parentScore": 85,
-"from": "https://consolationchamps.com/",
-"parentCats": [
-"music",
-"photo",
-"toys"
-]
-},
-{
-"url": "https://allure.com/story/what-are-angel-numbers",
-"parentScore": 85,
-"from": "https://consolationchamps.com/",
-"parentCats": [
-"music",
-"photo",
-"toys"
-]
-},
-{
-"url": "https://alvvays.bandcamp.com/album/blue-rev",
-"parentScore": 85,
-"from": "https://consolationchamps.com/",
-"parentCats": [
-"music",
-"photo",
-"toys"
-]
-},
-{
-"url": "https://buddie.bandcamp.com/album/agitator",
-"parentScore": 85,
-"from": "https://consolationchamps.com/",
-"parentCats": [
-"music",
-"photo",
-"toys"
-]
-},
-{
-"url": "https://christopherowens.bandcamp.com/album/i-wanna-run-barefoot-through-your-hair",
-"parentScore": 85,
-"from": "https://consolationchamps.com/",
-"parentCats": [
-"music",
-"photo",
-"toys"
-]
-},
-{
-"url": "https://deeperchi.bandcamp.com/album/careful",
-"parentScore": 85,
-"from": "https://consolationchamps.com/",
-"parentCats": [
-"music",
-"photo",
-"toys"
-]
-},
-{
-"url": "https://displayhomes.bandcamp.com/album/what-if-youre-right-theyre-wrong",
-"parentScore": 85,
-"from": "https://consolationchamps.com/",
-"parentCats": [
-"music",
-"photo",
-"toys"
-]
-},
-{
-"url": "https://ducksltdband.bandcamp.com/",
-"parentScore": 85,
-"from": "https://consolationchamps.com/",
-"parentCats": [
-"music",
-"photo",
-"toys"
-]
-},
-{
-"url": "https://ducksltdband.bandcamp.com/album/harms-way",
-"parentScore": 85,
-"from": "https://consolationchamps.com/",
-"parentCats": [
-"music",
-"photo",
-"toys"
-]
-},
-{
-"url": "https://enattendantana.bandcamp.com/album/principia",
-"parentScore": 85,
-"from": "https://consolationchamps.com/",
-"parentCats": [
-"music",
-"photo",
-"toys"
-]
-},
-{
-"url": "https://exclaim.ca/music/article/great-canadian-albums-you-might-have-missed-in-2024",
-"parentScore": 85,
-"from": "https://consolationchamps.com/",
-"parentCats": [
-"music",
-"photo",
-"toys"
-]
-},
-{
-"url": "https://flennen.bandcamp.com/",
-"parentScore": 85,
-"from": "https://consolationchamps.com/",
-"parentCats": [
-"music",
-"photo",
-"toys"
-]
-},
-{
-"url": "https://flennen.bandcamp.com/album/onyon",
-"parentScore": 85,
-"from": "https://consolationchamps.com/",
-"parentCats": [
-"music",
-"photo",
-"toys"
-]
-},
-{
-"url": "https://flyyingcolours.bandcamp.com/album/you-never-know",
-"parentScore": 85,
-"from": "https://consolationchamps.com/",
-"parentCats": [
-"music",
-"photo",
-"toys"
-]
-},
-{
-"url": "https://goodflyingbirds.bandcamp.com/album/talulahs-tape",
-"parentScore": 85,
-"from": "https://consolationchamps.com/",
-"parentCats": [
-"music",
-"photo",
-"toys"
-]
-},
-{
-"url": "https://i0.wp.com/yourmomhasablog.com/wp-content/uploads/2026/12/923061732_10245475154116642_4232699238735394016_n.jpg?ssl=1",
-"parentScore": 84,
-"from": "https://yourmomhasablog.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://i0.wp.com/yourmomhasablog.com/wp-content/uploads/2026/12/Gemini_Generated_Image_1713623226bb64d8-scaled.jpeg?ssl=1",
-"parentScore": 84,
-"from": "https://yourmomhasablog.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://apenny.me.uk/",
-"parentScore": 84,
-"from": "https://matrixster.co.uk/",
-"parentCats": [
-"games",
-"toys"
-]
-},
-{
-"url": "https://hotlinewebring.club/matrixster/next",
-"parentScore": 84,
-"from": "https://matrixster.co.uk/",
-"parentCats": [
-"games",
-"toys"
-]
-},
-{
-"url": "https://hotlinewebring.club/matrixster/previous",
-"parentScore": 84,
-"from": "https://matrixster.co.uk/",
-"parentCats": [
-"games",
-"toys"
-]
-},
-{
-"url": "https://webring.dinhe.net/",
-"parentScore": 84,
-"from": "https://matrixster.co.uk/",
-"parentCats": [
-"games",
-"toys"
-]
-},
-{
-"url": "https://webring.dinhe.net/next/https://matrixster.co.uk",
-"parentScore": 84,
-"from": "https://matrixster.co.uk/",
-"parentCats": [
-"games",
-"toys"
-]
-},
-{
-"url": "https://webring.dinhe.net/prev/https://matrixster.co.uk",
-"parentScore": 84,
-"from": "https://matrixster.co.uk/",
-"parentCats": [
-"games",
-"toys"
-]
-},
-{
-"url": "https://merrittk.itch.io/",
+"url": "https://twhl.info/vault/view/6666",
 "parentScore": 83,
-"from": "https://otherstrangeness.com/",
+"from": "https://microfox.dev/blog/12-09-btx",
 "parentCats": [
-"games",
+"programming",
+"dataviz"
+]
+},
+{
+"url": "https://acap.aq/",
+"parentScore": 82,
+"from": "https://mousefreemarion.org/",
+"parentCats": [
+"simulation",
 "toys"
 ]
 },
 {
-"url": "https://eastbaytimes.com/2024/07/22/berkeley-artists-floral-images-land-on-postal-service-stamps",
-"parentScore": 83,
-"from": "https://digitalfieldguide.com/",
+"url": "https://birdlife.org/",
+"parentScore": 82,
+"from": "https://mousefreemarion.org/",
+"parentCats": [
+"simulation",
+"toys"
+]
+},
+{
+"url": "https://birdlife.org/marine",
+"parentScore": 82,
+"from": "https://mousefreemarion.org/",
+"parentCats": [
+"simulation",
+"toys"
+]
+},
+{
+"url": "https://c4cfund.org/",
+"parentScore": 82,
+"from": "https://mousefreemarion.org/",
+"parentCats": [
+"simulation",
+"toys"
+]
+},
+{
+"url": "https://dffe.gov.za/",
+"parentScore": 82,
+"from": "https://mousefreemarion.org/",
+"parentCats": [
+"simulation",
+"toys"
+]
+},
+{
+"url": "https://eocaconservation.org/",
+"parentScore": 82,
+"from": "https://mousefreemarion.org/",
+"parentCats": [
+"simulation",
+"toys"
+]
+},
+{
+"url": "https://ferring.com/",
+"parentScore": 82,
+"from": "https://mousefreemarion.org/",
+"parentCats": [
+"simulation",
+"toys"
+]
+},
+{
+"url": "https://islandconservation.org/",
+"parentScore": 82,
+"from": "https://mousefreemarion.org/",
+"parentCats": [
+"simulation",
+"toys"
+]
+},
+{
+"url": "https://peterharrisonseabirds.com/about",
+"parentScore": 82,
+"from": "https://mousefreemarion.org/",
+"parentCats": [
+"simulation",
+"toys"
+]
+},
+{
+"url": "https://rspb.org.uk/",
+"parentScore": 82,
+"from": "https://mousefreemarion.org/",
+"parentCats": [
+"simulation",
+"toys"
+]
+},
+{
+"url": "https://sanccob.co.za/",
+"parentScore": 82,
+"from": "https://mousefreemarion.org/",
+"parentCats": [
+"simulation",
+"toys"
+]
+},
+{
+"url": "https://science.uct.ac.za/fitzpatrick",
+"parentScore": 82,
+"from": "https://mousefreemarion.org/",
+"parentCats": [
+"simulation",
+"toys"
+]
+},
+{
+"url": "https://sciencedesign.net/",
+"parentScore": 82,
+"from": "https://mousefreemarion.org/",
+"parentCats": [
+"simulation",
+"toys"
+]
+},
+{
+"url": "https://seabirds.net/",
+"parentScore": 82,
+"from": "https://mousefreemarion.org/",
+"parentCats": [
+"simulation",
+"toys"
+]
+},
+{
+"url": "https://thelewisfoundation.co.za/",
+"parentScore": 82,
+"from": "https://mousefreemarion.org/",
+"parentCats": [
+"simulation",
+"toys"
+]
+},
+{
+"url": "https://asastylefile.com/",
+"parentScore": 81,
+"from": "https://asauthors.org.au/",
+"parentCats": [
+"toys"
+]
+},
+{
+"url": "http://mpaa.org/",
+"parentScore": 80,
+"from": "https://anzsa.film/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "http://sonypictures.com.au/",
+"parentScore": 80,
+"from": "https://anzsa.film/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "http://universalpictures.com.au/",
+"parentScore": 80,
+"from": "https://anzsa.film/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://disney.com.au/",
+"parentScore": 80,
+"from": "https://anzsa.film/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://growthops.com.au/",
+"parentScore": 80,
+"from": "https://anzsa.film/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://netflix.com/",
+"parentScore": 80,
+"from": "https://anzsa.film/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://press.amazonmgmstudios.com/us/en",
+"parentScore": 80,
+"from": "https://anzsa.film/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://skydance.com/",
+"parentScore": 80,
+"from": "https://anzsa.film/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://amazon.de/hz/wishlist/ls/2UF8KRTWPCDCF?ref_=wl_share",
+"parentScore": 80,
+"from": "https://vowe.net/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://anoma.ly/hex",
+"parentScore": 80,
+"from": "https://vowe.net/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://blitztext.de/",
+"parentScore": 80,
+"from": "https://vowe.net/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://ecb.europa.eu/euro/banknotes/future_banknotes/html/design-proposals.de.html",
+"parentScore": 80,
+"from": "https://vowe.net/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.de.html",
+"parentScore": 80,
+"from": "https://vowe.net/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://frankgehtran.de/",
+"parentScore": 80,
+"from": "https://vowe.net/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
+"parentScore": 80,
+"from": "https://vowe.net/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://ftp.avm.de/fritzbox/fritzbox-5690-pro/deutschland/fritz.os",
+"parentScore": 80,
+"from": "https://vowe.net/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://helpx.adobe.com/photoshop/desktop/generative-ai/turn-generative-ai-features-off-or-on.html",
+"parentScore": 80,
+"from": "https://vowe.net/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://linuxmint-user-guide.readthedocs.io/en/latest/upgrade-to-mint-27.html",
+"parentScore": 80,
+"from": "https://vowe.net/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://lumevoice.com/blog/spokenly-pricing",
+"parentScore": 80,
+"from": "https://vowe.net/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "http://birdlife.org.za/",
+"parentScore": 80,
+"from": "https://africanbirdlife.org.za/",
 "parentCats": [
 "photo",
-"toys"
-]
-},
-{
-"url": "https://ktvu.com/video/1488161",
-"parentScore": 83,
-"from": "https://digitalfieldguide.com/",
-"parentCats": [
-"photo",
-"toys"
-]
-},
-{
-"url": "https://blueskydirectory.com/",
-"parentScore": 82,
-"from": "https://atproto.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://dribbble.com/AlxMedia",
-"parentScore": 82,
-"from": "https://agnarson.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://wordpress.org/themes/author/alxmedia",
-"parentScore": 82,
-"from": "https://agnarson.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://wordpress.org/themes/blogcards",
-"parentScore": 82,
-"from": "https://agnarson.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://wordpress.org/themes/inunity",
-"parentScore": 82,
-"from": "https://agnarson.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://wordpress.org/themes/timelines",
-"parentScore": 82,
-"from": "https://agnarson.com/",
-"parentCats": [
-"toys"
-]
-},
-{
-"url": "https://bookbub.com/profile/elizabeth-gauffreau",
-"parentScore": 81,
-"from": "https://lizgauffreau.com/",
-"parentCats": [
-"stories",
-"toys"
-]
-},
-{
-"url": "https://goodreads.com/author/show/18740495.Elizabeth_Gauffreau",
-"parentScore": 81,
-"from": "https://lizgauffreau.com/",
-"parentCats": [
-"stories",
-"toys"
-]
-},
-{
-"url": "https://linktr.ee/egauff",
-"parentScore": 81,
-"from": "https://lizgauffreau.com/",
-"parentCats": [
-"stories",
-"toys"
-]
-},
-{
-"url": "https://wordpress.com/abuse?report_url=https%3A%2F%2Flizgauffreau.com%2F",
-"parentScore": 81,
-"from": "https://lizgauffreau.com/",
-"parentCats": [
-"stories",
-"toys"
-]
-},
-{
-"url": "https://wordpress.com/log-in?redirect_to=https%3A%2F%2Fr-login.wordpress.com%2Fremote-login.php%3Faction%3Dlink%26back%3Dhttps%253A%252F%252Flizgauffreau.com%252F",
-"parentScore": 81,
-"from": "https://lizgauffreau.com/",
-"parentCats": [
-"stories",
-"toys"
-]
-},
-{
-"url": "https://wordpress.com/reader/blogs/111449070/posts/14091",
-"parentScore": 81,
-"from": "https://lizgauffreau.com/",
-"parentCats": [
-"stories",
-"toys"
-]
-},
-{
-"url": "https://community.wearebgc.org/",
-"parentScore": 80,
-"from": "https://wearebgc.vercel.app/about-us",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://community.wearebgc.org/events",
-"parentScore": 80,
-"from": "https://wearebgc.vercel.app/about-us",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://shop.wearebgc.org/",
-"parentScore": 80,
-"from": "https://wearebgc.vercel.app/about-us",
-"parentCats": [
-"programming"
-]
-},
-{
-"url": "https://mp.weixin.qq.com/s/BkmyS7urjbW70eEsa9JfOg",
-"parentScore": 80,
-"from": "https://alpinebirding.com/",
-"parentCats": [
-"nature"
-]
-},
-{
-"url": "https://tripadvisor.com/Attraction_Review-g297463-d8145857-Reviews-AlpineBirding-Chengdu_Sichuan.html",
-"parentScore": 80,
-"from": "https://alpinebirding.com/",
-"parentCats": [
-"nature"
-]
-},
-{
-"url": "https://zenfolio.com/alpinebirding/e/f226337423",
-"parentScore": 80,
-"from": "https://alpinebirding.com/",
-"parentCats": [
-"nature"
-]
-},
-{
-"url": "https://ownyourswarm.p3k.io/checkin/6b2e1f559c27e8142aac40e6/23f8cee0d7772beccef14dfed8aa3b24",
-"parentScore": 80,
-"from": "https://jamesvandyne.com/",
-"parentCats": [
-"maps",
-"toys"
-]
-},
-{
-"url": "https://ownyourswarm.p3k.io/checkin/6b2e1f559c27e8142aac40e6/26aef0c22bc99ea86087249ef09ec110",
-"parentScore": 80,
-"from": "https://jamesvandyne.com/",
-"parentCats": [
-"maps",
-"toys"
-]
-},
-{
-"url": "https://ownyourswarm.p3k.io/checkin/6b2e1f559c27e8142aac40e6/ba401a9bc7131eb2df60c4ba68113ecd",
-"parentScore": 80,
-"from": "https://jamesvandyne.com/",
-"parentCats": [
-"maps",
-"toys"
-]
-},
-{
-"url": "https://ownyourswarm.p3k.io/checkin/6b2e1f559c27e8142aac40e6/e6d50478ca87539cb6a2dcdcb99189d2",
-"parentScore": 80,
-"from": "https://jamesvandyne.com/",
-"parentCats": [
-"maps",
-"toys"
-]
-},
-{
-"url": "https://ownyourswarm.p3k.io/checkin/6b2f185cb80dc102ceb52949/807ab6d5b81631855e8a495ced4bb4a1",
-"parentScore": 80,
-"from": "https://jamesvandyne.com/",
-"parentCats": [
-"maps",
-"toys"
-]
-},
-{
-"url": "https://ownyourswarm.p3k.io/checkin/6b2f185cb80dc102ceb52949/c22990fee0cb8a7828af6597f2c8474d",
-"parentScore": 80,
-"from": "https://jamesvandyne.com/",
-"parentCats": [
-"maps",
-"toys"
-]
-},
-{
-"url": "https://ownyourswarm.p3k.io/checkin/6b2f185cb80dc102ceb52949/e82335de47d65f1f6f4d8215c70c1f6b",
-"parentScore": 80,
-"from": "https://jamesvandyne.com/",
-"parentCats": [
-"maps",
-"toys"
-]
-},
-{
-"url": "https://ownyourswarm.p3k.io/checkin/6b2f24709c27e8142ac07f5f/371c18c87892c6dc37e8a3aefd7d19c2",
-"parentScore": 80,
-"from": "https://jamesvandyne.com/",
-"parentCats": [
-"maps",
-"toys"
-]
-},
-{
-"url": "https://ownyourswarm.p3k.io/checkin/6b2f24709c27e8142ac07f5f/901d2062fe377d8f54b57d96cafc0d5b",
-"parentScore": 80,
-"from": "https://jamesvandyne.com/",
-"parentCats": [
-"maps",
-"toys"
-]
-},
-{
-"url": "https://ownyourswarm.p3k.io/checkin/6b2f24709c27e8142ac07f5f/ad030157a318a92c87ed3055f832872e",
-"parentScore": 80,
-"from": "https://jamesvandyne.com/",
-"parentCats": [
-"maps",
-"toys"
-]
-},
-{
-"url": "https://swarmapp.com/",
-"parentScore": 80,
-"from": "https://jamesvandyne.com/",
-"parentCats": [
-"maps",
-"toys"
-]
-},
-{
-"url": "https://africanbirdlife.org.za/",
-"parentScore": 79,
-"from": "https://birdlife.org.za/flock",
-"parentCats": [
 "nature",
+"indieweb"
+]
+},
+{
+"url": "https://forms.office.com/Pages/ResponsePage.aspx?id=pqhybT5ixEK4FwRbTfKt1Eaqn21lYyFFhlnttOeLyOpUNExUTERNR1lWVVVHWkwxWk9MNDFVQkhGTSQlQCN0PWcu",
+"parentScore": 79,
+"from": "https://collections.vam.ac.uk/item/O70740/sampler-unknown",
+"parentCats": [
 "toys"
 ]
 },
 {
-"url": "https://dha.gov.za/index.php/immigration-services",
+"url": "https://vandaimages.com/",
 "parentScore": 79,
-"from": "https://birdlife.org.za/flock",
+"from": "https://collections.vam.ac.uk/item/O70740/sampler-unknown",
 "parentCats": [
-"nature",
 "toys"
 ]
 },
 {
-"url": "https://ethical-agency.com/",
-"parentScore": 79,
-"from": "https://birdlife.org.za/flock",
-"parentCats": [
-"nature",
-"toys"
-]
-},
-{
-"url": "https://mousefreemarion.org/",
-"parentScore": 79,
-"from": "https://birdlife.org.za/flock",
-"parentCats": [
-"nature",
-"toys"
-]
-},
-{
-"url": "https://msccruises.co.za/",
-"parentScore": 79,
-"from": "https://birdlife.org.za/flock",
-"parentCats": [
-"nature",
-"toys"
-]
-},
-{
-"url": "https://msccruises.co.za/Booking?Category=IB&CruiseID=SX20280131CPTDUR&MacroCategory=INS&NewCruise=true&PriceCode=SXC15199ZA8016OK&Type=CROL&src=EFFF2DF55269401793D0650CBA573C67#/pricing",
-"parentScore": 79,
-"from": "https://birdlife.org.za/flock",
-"parentCats": [
-"nature",
-"toys"
-]
-},
-{
-"url": "https://msccruises.co.za/faq",
-"parentScore": 79,
-"from": "https://birdlife.org.za/flock",
-"parentCats": [
-"nature",
-"toys"
-]
-},
-{
-"url": "https://msccruises.co.za/health-and-safety-measures",
-"parentScore": 79,
-"from": "https://birdlife.org.za/flock",
-"parentCats": [
-"nature",
-"toys"
-]
-},
-{
-"url": "https://msccruises.co.za/manage-booking/before-you-go/travel-insurance",
-"parentScore": 79,
-"from": "https://birdlife.org.za/flock",
-"parentCats": [
-"nature",
-"toys"
-]
-},
-{
-"url": "https://msccruises.co.za/on-board/dining-and-drinks/drinks-packages",
-"parentScore": 79,
-"from": "https://birdlife.org.za/flock",
-"parentCats": [
-"nature",
-"toys"
-]
-},
-{
-"url": "https://msccruises.co.za/our-cruises/ships/msc-sinfonia",
-"parentScore": 79,
-"from": "https://birdlife.org.za/flock",
-"parentCats": [
-"nature",
-"toys"
-]
-},
-{
-"url": "http://tgcworldwide.com/",
-"parentScore": 79,
-"from": "https://jillianlauren.com/",
-"parentCats": [
-"world"
-]
-},
-{
-"url": "https://avclub.com/confronting-a-serial-killer-is-a-disturbing-must-watch-1846681870",
-"parentScore": 79,
-"from": "https://jillianlauren.com/",
-"parentCats": [
-"world"
-]
-},
-{
-"url": "https://geni.us/beholdthemonster",
-"parentScore": 79,
-"from": "https://jillianlauren.com/",
-"parentCats": [
-"world"
-]
-},
-{
-"url": "https://prweb.com/releases/womens_image_network_announces_its_23rd_womens_image_awards_film_television_nominees/prweb18155589.htm",
-"parentScore": 79,
-"from": "https://jillianlauren.com/",
-"parentCats": [
-"world"
-]
-},
-{
-"url": "https://bigblueoceancleanup.org/official-partners",
+"url": "http://eepurl.com/NBBFb",
 "parentScore": 78,
-"from": "https://f11workshops.com/",
+"from": "https://elevenmusic.com/",
 "parentCats": [
-"photo",
+"music",
 "toys"
 ]
 },
 {
-"url": "https://uplus2.org/",
-"parentScore": 78,
-"from": "https://f11workshops.com/",
-"parentCats": [
-"photo",
-"toys"
-]
-},
-{
-"url": "https://legalweb.io/",
-"parentScore": 78,
-"from": "https://caminovo.at/",
-"parentCats": [
-"world"
-]
-},
-{
-"url": "https://blackandwhitephotographymag.co.uk/",
+"url": "https://gmcsubscriptions.com/product/knitting-magazine",
 "parentScore": 77,
-"from": "https://outdoorphotographymagazine.co.uk/",
+"from": "https://knittingmag.com/",
 "parentCats": [
-"nature",
-"photo",
 "toys"
 ]
 },
 {
-"url": "https://breathemagazine.com/",
+"url": "https://pocketmags.com/knitting-magazine",
 "parentScore": 77,
-"from": "https://outdoorphotographymagazine.co.uk/",
+"from": "https://knittingmag.com/",
 "parentCats": [
-"nature",
-"photo",
 "toys"
 ]
 },
 {
-"url": "https://frontline-group.co.uk/store-finder",
+"url": "https://gmcsubscriptions.com/product-category/back-issues/gather",
 "parentScore": 77,
-"from": "https://outdoorphotographymagazine.co.uk/",
+"from": "https://gather-magazine.com/",
 "parentCats": [
-"nature",
-"photo",
 "toys"
 ]
 },
 {
-"url": "https://gather-magazine.com/",
+"url": "https://gmcsubscriptions.com/product/gather",
 "parentScore": 77,
-"from": "https://outdoorphotographymagazine.co.uk/",
+"from": "https://gather-magazine.com/",
 "parentCats": [
-"nature",
-"photo",
 "toys"
 ]
 },
 {
-"url": "https://gmcsubscriptions.com/",
+"url": "https://pocketmags.com/publishers/guild-of-master-craftsmen/gather-magazine",
 "parentScore": 77,
-"from": "https://outdoorphotographymagazine.co.uk/",
+"from": "https://gather-magazine.com/",
 "parentCats": [
-"nature",
-"photo",
 "toys"
-]
-},
-{
-"url": "https://gmcsubscriptions.com/product/outdoor-photography",
-"parentScore": 77,
-"from": "https://outdoorphotographymagazine.co.uk/",
-"parentCats": [
-"nature",
-"photo",
-"toys"
-]
-},
-{
-"url": "https://knittingmag.com/",
-"parentScore": 77,
-"from": "https://outdoorphotographymagazine.co.uk/",
-"parentCats": [
-"nature",
-"photo",
-"toys"
-]
-},
-{
-"url": "https://pocketmags.com/publishers/guild-of-master-craftsmen/outdoor-photography-magazine",
-"parentScore": 77,
-"from": "https://outdoorphotographymagazine.co.uk/",
-"parentCats": [
-"nature",
-"photo",
-"toys"
-]
-},
-{
-"url": "https://teenbreathe.co.uk/",
-"parentScore": 77,
-"from": "https://outdoorphotographymagazine.co.uk/",
-"parentCats": [
-"nature",
-"photo",
-"toys"
-]
-},
-{
-"url": "https://woodworkersinstitute.com/",
-"parentScore": 77,
-"from": "https://outdoorphotographymagazine.co.uk/",
-"parentCats": [
-"nature",
-"photo",
-"toys"
-]
-},
-{
-"url": "https://nfa.dk/en",
-"parentScore": 76,
-"from": "https://at.dk/en",
-"parentCats": [
-"world"
-]
-},
-{
-"url": "https://star.dk/en",
-"parentScore": 76,
-"from": "https://at.dk/en",
-"parentCats": [
-"world"
-]
-},
-{
-"url": "https://was.digst.dk/at-dk",
-"parentScore": 76,
-"from": "https://at.dk/en",
-"parentCats": [
-"world"
-]
-},
-{
-"url": "https://workplacedenmark.dk/",
-"parentScore": 76,
-"from": "https://at.dk/en",
-"parentCats": [
-"world"
-]
-},
-{
-"url": "https://spinsucks.com/communication/dreamforce-a-must-attend-event-for-marketers-and-pr-professionals",
-"parentScore": 76,
-"from": "https://christopherspenn.com/",
-"parentCats": [
-"games"
-]
-},
-{
-"url": "https://trustinsights.ai/",
-"parentScore": 76,
-"from": "https://christopherspenn.com/",
-"parentCats": [
-"games"
-]
-},
-{
-"url": "http://aonghusfallon.com/",
-"parentScore": 76,
-"from": "https://fromtheheartofeurope.eu/",
-"parentCats": [
-"politics",
-"world",
-"stories"
-]
-},
-{
-"url": "http://geoguessr.com/",
-"parentScore": 76,
-"from": "https://fromtheheartofeurope.eu/",
-"parentCats": [
-"politics",
-"world",
-"stories"
-]
-},
-{
-"url": "http://xyzscripts.com/",
-"parentScore": 76,
-"from": "https://fromtheheartofeurope.eu/",
-"parentCats": [
-"politics",
-"world",
-"stories"
-]
-},
-{
-"url": "https://adamtooze.substack.com/p/chartbook-484-turning-point-is-2026",
-"parentScore": 76,
-"from": "https://fromtheheartofeurope.eu/",
-"parentCats": [
-"politics",
-"world",
-"stories"
-]
-},
-{
-"url": "https://amzn.to/2JS91vw",
-"parentScore": 76,
-"from": "https://fromtheheartofeurope.eu/",
-"parentCats": [
-"politics",
-"world",
-"stories"
-]
-},
-{
-"url": "https://amzn.to/2LegohR",
-"parentScore": 76,
-"from": "https://fromtheheartofeurope.eu/",
-"parentCats": [
-"politics",
-"world",
-"stories"
-]
-},
-{
-"url": "https://amzn.to/2MoPYu5",
-"parentScore": 76,
-"from": "https://fromtheheartofeurope.eu/",
-"parentCats": [
-"politics",
-"world",
-"stories"
-]
-},
-{
-"url": "https://amzn.to/2WSF7dX",
-"parentScore": 76,
-"from": "https://fromtheheartofeurope.eu/",
-"parentCats": [
-"politics",
-"world",
-"stories"
-]
-},
-{
-"url": "https://amzn.to/2WSsAar",
-"parentScore": 76,
-"from": "https://fromtheheartofeurope.eu/",
-"parentCats": [
-"politics",
-"world",
-"stories"
-]
-},
-{
-"url": "https://amzn.to/355UuUQ",
-"parentScore": 76,
-"from": "https://fromtheheartofeurope.eu/",
-"parentCats": [
-"politics",
-"world",
-"stories"
-]
-},
-{
-"url": "https://amzn.to/375u0UQ",
-"parentScore": 76,
-"from": "https://fromtheheartofeurope.eu/",
-"parentCats": [
-"politics",
-"world",
-"stories"
-]
-},
-{
-"url": "https://amzn.to/3aPGH8E",
-"parentScore": 76,
-"from": "https://fromtheheartofeurope.eu/",
-"parentCats": [
-"politics",
-"world",
-"stories"
-]
-},
-{
-"url": "https://amzn.to/3aeDlM4",
-"parentScore": 76,
-"from": "https://fromtheheartofeurope.eu/",
-"parentCats": [
-"politics",
-"world",
-"stories"
-]
-},
-{
-"url": "https://amzn.to/3b4LQty",
-"parentScore": 76,
-"from": "https://fromtheheartofeurope.eu/",
-"parentCats": [
-"politics",
-"world",
-"stories"
-]
-},
-{
-"url": "https://amzn.to/3b5OvmS",
-"parentScore": 76,
-"from": "https://fromtheheartofeurope.eu/",
-"parentCats": [
-"politics",
-"world",
-"stories"
-]
-},
-{
-"url": "https://artwork.atabook.org/",
-"parentScore": 76,
-"from": "https://artwork.neocities.org/",
-"parentCats": [
-"photo",
-"retro"
 ]
 },
 {
@@ -3842,6 +3507,24 @@
 "toys",
 "dataviz",
 "photo"
+]
+},
+{
+"url": "https://gmcsubscriptions.com/product/blackwhite-photography",
+"parentScore": 76,
+"from": "https://blackandwhitephotographymag.co.uk/",
+"parentCats": [
+"photo",
+"toys"
+]
+},
+{
+"url": "https://pocketmags.com/publishers/guild-of-master-craftsmen/black-and-white-photography-magazine",
+"parentScore": 76,
+"from": "https://blackandwhitephotographymag.co.uk/",
+"parentCats": [
+"photo",
+"toys"
 ]
 },
 {
@@ -7999,6 +7682,38 @@
 "from": "https://iso27001security.com/",
 "parentCats": [
 "dataviz"
+]
+},
+{
+"url": "https://bloomsbury.com/discover/bloomsbury-digital-resources/products/library-form",
+"parentScore": 75,
+"from": "https://bloomsburyvisualarts.com/home",
+"parentCats": [
+"art"
+]
+},
+{
+"url": "https://bloomsbury.com/newsletters/bloomsbury-visual-arts",
+"parentScore": 75,
+"from": "https://bloomsburyvisualarts.com/home",
+"parentCats": [
+"art"
+]
+},
+{
+"url": "https://bloomsbury.com/us/discover/bloomsbury-digital-resources",
+"parentScore": 75,
+"from": "https://bloomsburyvisualarts.com/home",
+"parentCats": [
+"art"
+]
+},
+{
+"url": "https://p13n-bloomsbury.highwire.org/register?return-url=https%3A%2F%2Fwww.bloomsburyvisualarts.com%2Fhome",
+"parentScore": 75,
+"from": "https://bloomsburyvisualarts.com/home",
+"parentCats": [
+"art"
 ]
 },
 {
@@ -17618,6 +17333,109 @@
 ]
 },
 {
+"url": "https://about.me/yaron.assa",
+"parentScore": 73,
+"from": "https://pthenq.io/",
+"parentCats": [
+"philosophy",
+"programming"
+]
+},
+{
+"url": "https://buttondown.com/pthenq",
+"parentScore": 73,
+"from": "https://pthenq.io/",
+"parentCats": [
+"philosophy",
+"programming"
+]
+},
+{
+"url": "https://feedbin.com/?subscribe=https%3A%2F%2Favdi.org%2Ffeed%2F",
+"parentScore": 73,
+"from": "https://avdi.org/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://feedly.com/i/discover?query=feed%2Fhttps%3A%2F%2Favdi.org%2Ffeed%2F",
+"parentScore": 73,
+"from": "https://avdi.org/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://inoreader.com/?add_feed=https%3A%2F%2Favdi.org%2Ffeed%2F",
+"parentScore": 73,
+"from": "https://avdi.org/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://newsblur.com/?url=https%3A%2F%2Favdi.org%2Ffeed%2F",
+"parentScore": 73,
+"from": "https://avdi.org/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://theoldreader.com/feeds/subscribe?url=https%3A%2F%2Favdi.org%2Ffeed%2F",
+"parentScore": 73,
+"from": "https://avdi.org/",
+"parentCats": [
+"toys",
+"photo"
+]
+},
+{
+"url": "https://sastrugipress.com/books/adventure-expedition-one",
+"parentScore": 73,
+"from": "https://store.aaronrlinsdau.com/products/the-denali-expedition-bundle-ebook",
+"parentCats": [
+"games"
+]
+},
+{
+"url": "https://sastrugipress.com/books/how-to-keep-your-feet-warm-in-the-cold",
+"parentScore": 73,
+"from": "https://store.aaronrlinsdau.com/products/the-denali-expedition-bundle-ebook",
+"parentCats": [
+"games"
+]
+},
+{
+"url": "https://sastrugipress.com/books/lost-windy-corner",
+"parentScore": 73,
+"from": "https://store.aaronrlinsdau.com/products/the-denali-expedition-bundle-ebook",
+"parentCats": [
+"games"
+]
+},
+{
+"url": "https://sastrugipress.com/books/the-motivated-amateurs-guide-to-winter-camping",
+"parentScore": 73,
+"from": "https://store.aaronrlinsdau.com/products/the-denali-expedition-bundle-ebook",
+"parentCats": [
+"games"
+]
+},
+{
+"url": "https://shopify.com/63345852514/account/orders?buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJpeWR3ZWQtdngubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk5MTgyNDQ5LCJuYmYiOjE3OTg1Nzc2NDl9.ANrHJbYXnfGfYUVlTCZDWTHbApFRfmA9n2i786z0t3g&locale=en&region_country=US",
+"parentScore": 73,
+"from": "https://store.aaronrlinsdau.com/products/the-denali-expedition-bundle-ebook",
+"parentCats": [
+"games"
+]
+},
+{
 "url": "https://aatishb.com/myriad",
 "parentScore": 72,
 "from": "https://flowingdata.com/"
@@ -24115,6 +23933,144 @@
 "parentCats": [
 "math",
 "toys"
+]
+},
+{
+"url": "https://10play.com.au/",
+"parentScore": 70,
+"from": "https://freetv.com.au/",
+"parentCats": [
+"politics"
+]
+},
+{
+"url": "https://7plus.com.au/",
+"parentScore": 70,
+"from": "https://freetv.com.au/",
+"parentCats": [
+"politics"
+]
+},
+{
+"url": "https://clearads.com.au/",
+"parentScore": 70,
+"from": "https://freetv.com.au/",
+"parentCats": [
+"politics"
+]
+},
+{
+"url": "https://imparja.com/",
+"parentScore": 70,
+"from": "https://freetv.com.au/",
+"parentCats": [
+"politics"
+]
+},
+{
+"url": "https://nine.com.au/",
+"parentScore": 70,
+"from": "https://freetv.com.au/",
+"parentCats": [
+"politics"
+]
+},
+{
+"url": "https://wintv.com.au/",
+"parentScore": 70,
+"from": "https://freetv.com.au/",
+"parentCats": [
+"politics"
+]
+},
+{
+"url": "http://onemusic.com.au/",
+"parentScore": 69,
+"from": "https://apraamcos.com.au/",
+"parentCats": [
+"music",
+"learning",
+"photo"
+]
+},
+{
+"url": "https://app-oc.readspeaker.com/cgi-bin/rsent?customerid=11842&lang=en_au&readclass=readspeakContent&url=https%3A%2F%2Fwww.apraamcos.com.au%2F",
+"parentScore": 69,
+"from": "https://apraamcos.com.au/",
+"parentCats": [
+"music",
+"learning",
+"photo"
+]
+},
+{
+"url": "https://aria.com.au/industry/isrc",
+"parentScore": 69,
+"from": "https://apraamcos.com.au/",
+"parentCats": [
+"music",
+"learning",
+"photo"
+]
+},
+{
+"url": "https://copyright.org.au/",
+"parentScore": 69,
+"from": "https://apraamcos.com.au/",
+"parentCats": [
+"music",
+"learning",
+"photo"
+]
+},
+{
+"url": "https://onemusic.com.au/",
+"parentScore": 69,
+"from": "https://apraamcos.com.au/",
+"parentCats": [
+"music",
+"learning",
+"photo"
+]
+},
+{
+"url": "https://nfa.elsevierpure.com/en/home/index",
+"parentScore": 68,
+"from": "https://nfa.dk/en",
+"parentCats": [
+"games"
+]
+},
+{
+"url": "https://was.digst.dk/nfa-dk",
+"parentScore": 68,
+"from": "https://nfa.dk/en",
+"parentCats": [
+"games"
+]
+},
+{
+"url": "https://twomarket.neocities.org/",
+"parentScore": 67,
+"from": "https://raulonline.neocities.org/",
+"parentCats": [
+"world"
+]
+},
+{
+"url": "http://post.borger.dk/send/14e2941e-e114-4397-8115-910723206355?lang=en%2F",
+"parentScore": 67,
+"from": "https://star.dk/en",
+"parentCats": [
+"games"
+]
+},
+{
+"url": "https://was.digst.dk/star-dk",
+"parentScore": 67,
+"from": "https://star.dk/en",
+"parentCats": [
+"games"
 ]
 }
 ]
